@@ -1,21 +1,6 @@
 USE condotrack
 GO
 
-/* ===================== Tabla de apoyo para el trigger histórico ===================== */
-IF OBJECT_ID('historial_estado_equipos') IS NULL
-CREATE TABLE historial_estado_equipos
-(
-  id_historial    INT IDENTITY(1,1) NOT NULL,
-  id_equipo       INT               NOT NULL,
-  estado_anterior VARCHAR(50)       NOT NULL,
-  estado_nuevo    VARCHAR(50)       NOT NULL,
-  fecha_cambio    DATETIME          NOT NULL DEFAULT GETDATE(),
-  usuario_bd      NVARCHAR(128)     NOT NULL DEFAULT SUSER_SNAME(),
-  CONSTRAINT PK_historial_estado_equipos PRIMARY KEY (id_historial),
-  CONSTRAINT FK_equipos_TO_historial FOREIGN KEY (id_equipo) REFERENCES equipos (id_equipo)
-)
-GO
-
 /* ============================ YANCE ABREGU, DEYBIS ============================ */
 
 -- 1. SP reporte: gasto de mantenimiento por edificio en un periodo (HAVING + subconsulta + manejo de errores)
@@ -78,9 +63,9 @@ CREATE OR ALTER PROCEDURE sp_generar_alertas
 AS
 BEGIN
   SET NOCOUNT ON;
-  DECLARE @id_plan INT, @proxima DATE, @frecuencia VARCHAR(50), @equipo VARCHAR(50),
+  DECLARE @id_plan INT, @proxima DATE, @frecuencia VARCHAR(20), @equipo NVARCHAR(50),
           @id_alerta INT, @generadas INT = 0, @omitidas INT = 0,
-          @hoy DATE = CAST(GETDATE() AS DATE), @mensaje VARCHAR(250);
+          @hoy DATE = CAST(GETDATE() AS DATE), @mensaje NVARCHAR(250);
   BEGIN TRY
     IF @dias_anticipacion < 0
       THROW 50002, 'Los días de anticipación no pueden ser negativos.', 1;
@@ -95,14 +80,14 @@ BEGIN
     FETCH NEXT FROM cur_planes INTO @id_plan, @proxima, @frecuencia, @equipo;
     WHILE @@FETCH_STATUS = 0
     BEGIN
-      IF EXISTS (SELECT 1 FROM alertas WHERE id_plan = @id_plan AND estado = 'pendiente')
+      IF EXISTS (SELECT 1 FROM alertas WHERE id_plan = @id_plan AND estado IN ('pendiente', 'en atención', 'vencida'))
         SET @omitidas += 1;
       ELSE
       BEGIN
         IF @proxima < @hoy
-          SET @mensaje = 'VENCIDO: mantenimiento ' + @frecuencia + ' de ' + @equipo + ' debió realizarse el ' + CONVERT(VARCHAR(10), @proxima, 23);
+          SET @mensaje = N'VENCIDO: mantenimiento ' + @frecuencia + ' de ' + @equipo + N' debió realizarse el ' + CONVERT(VARCHAR(10), @proxima, 23);
         ELSE
-          SET @mensaje = 'Próximo: mantenimiento ' + @frecuencia + ' de ' + @equipo + ' programado para el ' + CONVERT(VARCHAR(10), @proxima, 23);
+          SET @mensaje = N'Próximo: mantenimiento ' + @frecuencia + ' de ' + @equipo + ' programado para el ' + CONVERT(VARCHAR(10), @proxima, 23);
         SELECT @id_alerta = ISNULL(MAX(id_alerta), 0) + 1 FROM alertas;
         INSERT INTO alertas (id_alerta, fecha_generacion, estado, mensaje, id_plan)
         VALUES (@id_alerta, @hoy, 'pendiente', @mensaje, @id_plan);
@@ -113,7 +98,7 @@ BEGIN
     CLOSE cur_planes;
     DEALLOCATE cur_planes;
     COMMIT TRANSACTION;
-    SELECT @generadas AS alertas_generadas, @omitidas AS planes_con_alerta_pendiente;
+    SELECT @generadas AS alertas_generadas, @omitidas AS planes_con_alerta_abierta;
   END TRY
   BEGIN CATCH
     IF @@TRANCOUNT > 0 ROLLBACK TRANSACTION;
@@ -171,16 +156,16 @@ BEGIN
       THROW 50013, 'El plan no corresponde al equipo indicado.', 1;
 
     SELECT @id_orden = ISNULL(MAX(id_orden), 0) + 1 FROM ordenes_trabajo;
-    INSERT INTO ordenes_trabajo (id_orden, fecha_programada, fecha_ejecucion, estado, id_equipo, id_plan, id_proveedor)
-    VALUES (@id_orden, @fecha_programada, NULL, 'pendiente', @id_equipo, @id_plan, @id_proveedor);
+    INSERT INTO ordenes_trabajo (id_orden, tipo, fecha_programada, fecha_ejecucion, estado, id_equipo, id_plan, id_proveedor)
+    VALUES (@id_orden, CASE WHEN @id_plan IS NULL THEN 'correctivo' ELSE 'preventivo' END,
+            @fecha_programada, NULL, 'pendiente', @id_equipo, @id_plan, @id_proveedor);
 
     IF @id_plan IS NULL
       UPDATE equipos SET estado = 'en mantenimiento'
       WHERE id_equipo = @id_equipo AND estado = 'operativo';
 
     COMMIT TRANSACTION;
-    SELECT o.id_orden, o.fecha_programada, o.estado,
-           CASE WHEN o.id_plan IS NULL THEN 'correctivo' ELSE 'preventivo' END AS tipo,
+    SELECT o.id_orden, o.fecha_programada, o.estado, o.tipo,
            q.nombre AS equipo, q.estado AS estado_equipo, pr.razon_social AS proveedor
     FROM ordenes_trabajo o
     JOIN equipos q      ON q.id_equipo = o.id_equipo
@@ -204,7 +189,7 @@ RETURN
          o.fecha_programada,
          o.fecha_ejecucion,
          o.estado,
-         CASE WHEN o.id_plan IS NULL THEN 'correctivo' ELSE 'preventivo' END AS tipo,
+         o.tipo,
          pr.razon_social AS proveedor,
          ts.nombre AS servicio,
          (SELECT ISNULL(SUM(p.monto), 0) FROM pagos p WHERE p.id_orden = o.id_orden) AS costo
@@ -241,7 +226,7 @@ BEGIN
     FROM equipos q
     JOIN areas_comunes a   ON a.id_area = q.id_area
     JOIN edificios e       ON e.id_edificio = a.id_edificio
-    JOIN ordenes_trabajo o ON o.id_equipo = q.id_equipo AND o.id_plan IS NULL
+    JOIN ordenes_trabajo o ON o.id_equipo = q.id_equipo AND o.tipo = 'correctivo'
     CROSS APPLY (SELECT ISNULL(SUM(p.monto), 0) AS costo FROM pagos p WHERE p.id_orden = o.id_orden) c
     GROUP BY e.nombre, q.id_equipo, q.nombre, q.estado
     HAVING COUNT(o.id_orden) >= @min_correctivas
@@ -253,15 +238,15 @@ BEGIN
 END
 GO
 
--- 11. SP con cursor e IF-ELSE: recalcula la calificación de cada proveedor según su cumplimiento
+-- 11. SP con cursor e IF-ELSE: recalcula la calificación (1 a 5) según el % de órdenes exigibles culminadas
 CREATE OR ALTER PROCEDURE sp_actualizar_calificacion_proveedores
 AS
 BEGIN
   SET NOCOUNT ON;
-  DECLARE @id_proveedor INT, @anterior DECIMAL(10,2), @total INT, @culminadas INT,
-          @tasa DECIMAL(5,2), @nueva DECIMAL(10,2);
+  DECLARE @id_proveedor INT, @anterior DECIMAL(3,2), @total INT, @culminadas INT,
+          @tasa DECIMAL(5,2), @nueva DECIMAL(3,2);
   DECLARE @cambios TABLE (id_proveedor INT, ordenes INT, culminadas INT, cumplimiento DECIMAL(5,2),
-                          calificacion_anterior DECIMAL(10,2), calificacion_nueva DECIMAL(10,2));
+                          calificacion_anterior DECIMAL(3,2), calificacion_nueva DECIMAL(3,2));
   BEGIN TRY
     BEGIN TRANSACTION;
     DECLARE cur_prov CURSOR LOCAL FOR
@@ -270,9 +255,13 @@ BEGIN
     FETCH NEXT FROM cur_prov INTO @id_proveedor, @anterior;
     WHILE @@FETCH_STATUS = 0
     BEGIN
+      -- Solo cuentan las órdenes que ya debían ejecutarse (fecha programada anterior a hoy)
       SELECT @total = COUNT(*),
              @culminadas = SUM(CASE WHEN estado = 'culminada' THEN 1 ELSE 0 END)
-      FROM ordenes_trabajo WHERE id_proveedor = @id_proveedor;
+      FROM ordenes_trabajo
+      WHERE id_proveedor = @id_proveedor
+        AND estado <> 'cancelada'
+        AND fecha_programada < CAST(GETDATE() AS DATE);
 
       IF @total = 0
         SET @nueva = @anterior;
@@ -312,18 +301,14 @@ BEGIN
 END
 GO
 
--- 12. Trigger de control: impide registrar pagos inválidos
+-- 12. Trigger de control: impide registrar pagos de órdenes no culminadas
+-- (la regla del monto positivo se controla con la restricción CHECK CK_pagos_monto)
 CREATE OR ALTER TRIGGER tr_control_pagos
 ON pagos
 AFTER INSERT, UPDATE
 AS
 BEGIN
   SET NOCOUNT ON;
-  IF EXISTS (SELECT 1 FROM inserted WHERE monto <= 0)
-  BEGIN
-    ROLLBACK TRANSACTION;
-    THROW 50030, 'El monto del pago debe ser mayor que cero.', 1;
-  END
   IF EXISTS (SELECT 1 FROM inserted i
              JOIN ordenes_trabajo o ON o.id_orden = i.id_orden
              WHERE o.estado <> 'culminada')

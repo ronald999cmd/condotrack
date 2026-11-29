@@ -13,7 +13,7 @@ db.createCollection("equipos", {
       required: ["_id", "nombre", "tipo", "estado", "ubicacion", "plan", "ultimos_mantenimientos"],
       properties: {
         _id: { bsonType: "int", minimum: 1, description: "id_equipo del modelo relacional" },
-        nombre: { enum: ["Ascensor", "Cisterna", "Bomba de agua", "Tablero eléctrico", "Sistema contra incendios"] },
+        nombre: { bsonType: "string", minLength: 3, maxLength: 50 },
         tipo: { bsonType: "string", minLength: 3, maxLength: 100 },
         marca_modelo: { bsonType: "string", maxLength: 100 },
         fecha_instalacion: { bsonType: "date" },
@@ -35,7 +35,7 @@ db.createCollection("equipos", {
             id_plan: { bsonType: "int" },
             frecuencia: { enum: ["mensual", "trimestral", "semestral", "anual"] },
             proxima_fecha: { bsonType: "date" },
-            tipo_mantenimiento: { enum: ["preventivo", "correctivo"] }
+            tipo_mantenimiento: { enum: ["preventivo", "predictivo"] }
           }
         },
         especificaciones: { bsonType: "object", description: "Campos técnicos que varían según el tipo de equipo" },

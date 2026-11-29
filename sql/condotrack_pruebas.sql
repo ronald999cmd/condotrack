@@ -1,3 +1,6 @@
+/* Pruebas de los 15 objetos de CondoTrack.
+   Los resultados dependen de la fecha de ejecución, porque varios objetos usan GETDATE().
+   Los resultados del informe corresponden a la ejecución del 29/11/2026. */
 USE condotrack
 GO
 SET NOCOUNT ON;
@@ -21,8 +24,9 @@ GO
 
 PRINT '#### 3. Consulta: equipos sin mantenimiento culminado en los últimos 120 días';
 SELECT e.nombre AS edificio, q.id_equipo, q.nombre AS equipo, q.estado,
-       (SELECT MAX(o.fecha_ejecucion) FROM ordenes_trabajo o
-        WHERE o.id_equipo = q.id_equipo AND o.estado = 'culminada') AS ultimo_mantenimiento
+       COALESCE(CONVERT(VARCHAR(10),
+              (SELECT MAX(o.fecha_ejecucion) FROM ordenes_trabajo o
+               WHERE o.id_equipo = q.id_equipo AND o.estado = 'culminada'), 23), 'Sin registro') AS ultimo_mantenimiento
 FROM equipos q
 JOIN areas_comunes a ON a.id_area = q.id_area
 JOIN edificios e     ON e.id_edificio = a.id_edificio
@@ -60,12 +64,13 @@ ORDER BY costo_promedio_orden DESC;
 GO
 
 /* ===================== FERNÁNDEZ ROJAS, SEBASTIAN FACUNDO ===================== */
+DECLARE @fecha DATE = DATEADD(DAY, 7, CAST(GETDATE() AS DATE));  -- una semana después de la ejecución
 PRINT '#### 7. sp_registrar_orden_trabajo (orden correctiva para el ascensor 9)';
-EXEC sp_registrar_orden_trabajo @id_equipo = 9, @id_proveedor = 1, @fecha_programada = '2026-12-05';
+EXEC sp_registrar_orden_trabajo @id_equipo = 9, @id_proveedor = 1, @fecha_programada = @fecha;
 PRINT '#### 7b. sp_registrar_orden_trabajo con equipo inexistente';
-EXEC sp_registrar_orden_trabajo @id_equipo = 99, @id_proveedor = 1, @fecha_programada = '2026-12-05';
+EXEC sp_registrar_orden_trabajo @id_equipo = 99, @id_proveedor = 1, @fecha_programada = @fecha;
 PRINT '#### 7c. sp_registrar_orden_trabajo con plan que no corresponde al equipo';
-EXEC sp_registrar_orden_trabajo @id_equipo = 9, @id_proveedor = 1, @fecha_programada = '2026-12-05', @id_plan = 3;
+EXEC sp_registrar_orden_trabajo @id_equipo = 9, @id_proveedor = 1, @fecha_programada = @fecha, @id_plan = 3;
 GO
 
 PRINT '#### 8. fn_historial_equipo (ascensor 19)';
@@ -100,15 +105,15 @@ GO
 PRINT '#### 12. tr_control_pagos: pago de una orden en proceso';
 BEGIN TRY
   INSERT INTO pagos (id_pago, monto, fecha, comprobante, categoria, id_orden)
-  VALUES (47, 300.00, CAST(GETDATE() AS DATE), 'F001-1047', 'mano de obra', 1);
+  VALUES (999, 300.00, CAST(GETDATE() AS DATE), 'F001-9999', 'mano de obra', 61);
 END TRY
 BEGIN CATCH
   SELECT ERROR_NUMBER() AS numero_error, ERROR_MESSAGE() AS mensaje_error;
 END CATCH
-PRINT '#### 12b. tr_control_pagos: pago con monto negativo';
+PRINT '#### 12b. Restricción CK_pagos_monto: pago con monto negativo';
 BEGIN TRY
   INSERT INTO pagos (id_pago, monto, fecha, comprobante, categoria, id_orden)
-  VALUES (47, -50.00, CAST(GETDATE() AS DATE), 'F001-1047', 'repuestos', 38);
+  VALUES (999, -50.00, CAST(GETDATE() AS DATE), 'F001-9999', 'repuestos', 1);
 END TRY
 BEGIN CATCH
   SELECT ERROR_NUMBER() AS numero_error, ERROR_MESSAGE() AS mensaje_error;

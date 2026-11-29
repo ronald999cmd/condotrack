@@ -17,7 +17,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 1,
       frecuencia: "semestral",
-      proxima_fecha: ISODate("2026-10-21T00:00:00Z"),
+      proxima_fecha: ISODate("2026-11-10T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -26,16 +26,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 2,
-        fecha: ISODate("2026-07-10T00:00:00Z"),
+        id_orden: 4,
+        fecha: ISODate("2026-05-11T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Limpieza y desinfección de cisterna",
-        costo: 504.39
+        costo: 564.98
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 504.39
+    gasto_acumulado: 564.98
   },
   {
     _id: 2,
@@ -53,7 +53,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 2,
       frecuencia: "trimestral",
-      proxima_fecha: ISODate("2026-12-19T00:00:00Z"),
+      proxima_fecha: ISODate("2026-12-04T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -62,16 +62,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 3,
+        id_orden: 43,
+        fecha: ISODate("2026-09-05T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 515.37
+      },
+      {
+        id_orden: 11,
         fecha: ISODate("2026-06-05T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Revisión de bombas de agua",
-        costo: 379.39
+        costo: 412.99
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 379.39
+    total_mantenimientos: 2,
+    gasto_acumulado: 928.36
   },
   {
     _id: 3,
@@ -89,7 +97,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 3,
       frecuencia: "anual",
-      proxima_fecha: ISODate("2027-01-02T00:00:00Z"),
+      proxima_fecha: ISODate("2027-07-24T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -98,24 +106,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 4,
+        id_orden: 30,
         fecha: ISODate("2026-07-26T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Mantenimiento de tablero eléctrico",
-        costo: 782.79
+        costo: 607.65
       },
       {
-        id_orden: 5,
-        fecha: ISODate("2026-05-06T00:00:00Z"),
+        id_orden: 2,
+        fecha: ISODate("2026-05-04T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Reparación correctiva",
-        costo: 561.11
+        costo: 1125.44
       }
     ],
     total_mantenimientos: 2,
-    gasto_acumulado: 1343.9
+    gasto_acumulado: 1733.09
   },
   {
     _id: 4,
@@ -133,7 +141,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 4,
       frecuencia: "mensual",
-      proxima_fecha: ISODate("2026-12-19T00:00:00Z"),
+      proxima_fecha: ISODate("2026-10-14T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -143,16 +151,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 6,
-        fecha: ISODate("2026-07-07T00:00:00Z"),
+        id_orden: 48,
+        fecha: ISODate("2026-09-15T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Ascensores Andinos S.A.C.",
         servicio: "Mantenimiento preventivo de ascensor",
-        costo: 944.04
+        costo: 498.39
+      },
+      {
+        id_orden: 36,
+        fecha: ISODate("2026-08-14T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 486.26
+      },
+      {
+        id_orden: 25,
+        fecha: ISODate("2026-07-16T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 493.52
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 944.04
+    total_mantenimientos: 4,
+    gasto_acumulado: 1899.03
   },
   {
     _id: 5,
@@ -180,16 +204,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 7,
-        fecha: ISODate("2026-10-05T00:00:00Z"),
+        id_orden: 1,
+        fecha: ISODate("2026-05-04T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Protección Contra Incendios del Perú S.A.C.",
         servicio: "Inspección de sistema contra incendios",
-        costo: 1077.19
+        costo: 962.38
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 1077.19
+    gasto_acumulado: 962.38
   },
   {
     _id: 6,
@@ -216,16 +240,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 9,
+        id_orden: 50,
         fecha: ISODate("2026-09-17T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "Juan Pérez Gamarra",
         servicio: "Reparación correctiva",
-        costo: 712.19
+        costo: 1065.46
+      },
+      {
+        id_orden: 24,
+        fecha: ISODate("2026-07-08T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Limpieza y desinfección de cisterna",
+        costo: 538.32
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 712.19
+    total_mantenimientos: 2,
+    gasto_acumulado: 1603.78
   },
   {
     _id: 7,
@@ -243,7 +275,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 7,
       frecuencia: "trimestral",
-      proxima_fecha: ISODate("2026-10-18T00:00:00Z"),
+      proxima_fecha: ISODate("2026-11-16T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -252,24 +284,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 11,
-        fecha: ISODate("2026-10-25T00:00:00Z"),
+        id_orden: 38,
+        fecha: ISODate("2026-08-16T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Revisión de bombas de agua",
-        costo: 597.36
+        costo: 362.95
       },
       {
-        id_orden: 10,
-        fecha: ISODate("2026-07-18T00:00:00Z"),
+        id_orden: 27,
+        fecha: ISODate("2026-07-16T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Reparación correctiva",
-        costo: 351.15
+        costo: 606.68
+      },
+      {
+        id_orden: 6,
+        fecha: ISODate("2026-05-15T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 508.91
       }
     ],
-    total_mantenimientos: 2,
-    gasto_acumulado: 948.51
+    total_mantenimientos: 3,
+    gasto_acumulado: 1478.54
   },
   {
     _id: 8,
@@ -294,18 +334,9 @@ db.equipos.insertMany([
       amperaje_a: 225,
       tension_v: 380
     },
-    ultimos_mantenimientos: [
-      {
-        id_orden: 12,
-        fecha: ISODate("2026-10-17T00:00:00Z"),
-        tipo: "preventivo",
-        proveedor: "ElectroMant Técnicos S.R.L.",
-        servicio: "Mantenimiento de tablero eléctrico",
-        costo: 721.71
-      }
-    ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 721.71
+    ultimos_mantenimientos: [],
+    total_mantenimientos: 0,
+    gasto_acumulado: 0
   },
   {
     _id: 9,
@@ -323,7 +354,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 9,
       frecuencia: "mensual",
-      proxima_fecha: ISODate("2027-01-14T00:00:00Z"),
+      proxima_fecha: ISODate("2026-12-14T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -333,24 +364,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 13,
-        fecha: ISODate("2026-10-14T00:00:00Z"),
+        id_orden: 60,
+        fecha: ISODate("2026-11-16T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Juan Pérez Gamarra",
         servicio: "Mantenimiento preventivo de ascensor",
-        costo: 1037.02
+        costo: 389.47
       },
       {
-        id_orden: 14,
-        fecha: ISODate("2026-06-22T00:00:00Z"),
-        tipo: "correctivo",
-        proveedor: "Juan Pérez Gamarra",
-        servicio: "Reparación correctiva",
-        costo: 1070.39
+        id_orden: 54,
+        fecha: ISODate("2026-10-14T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 687.0
+      },
+      {
+        id_orden: 49,
+        fecha: ISODate("2026-09-14T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 603.74
       }
     ],
-    total_mantenimientos: 2,
-    gasto_acumulado: 2107.41
+    total_mantenimientos: 7,
+    gasto_acumulado: 3852.06
   },
   {
     _id: 10,
@@ -396,7 +435,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 11,
       frecuencia: "semestral",
-      proxima_fecha: ISODate("2026-10-19T00:00:00Z"),
+      proxima_fecha: ISODate("2026-11-19T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -405,16 +444,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 17,
-        fecha: ISODate("2026-07-07T00:00:00Z"),
+        id_orden: 7,
+        fecha: ISODate("2026-05-19T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Limpieza y desinfección de cisterna",
-        costo: 481.54
+        costo: 503.3
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 481.54
+    gasto_acumulado: 503.3
   },
   {
     _id: 12,
@@ -432,7 +471,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 12,
       frecuencia: "trimestral",
-      proxima_fecha: ISODate("2027-01-10T00:00:00Z"),
+      proxima_fecha: ISODate("2027-01-24T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -441,16 +480,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 18,
-        fecha: ISODate("2026-07-25T00:00:00Z"),
+        id_orden: 55,
+        fecha: ISODate("2026-10-24T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Revisión de bombas de agua",
-        costo: 527.04
+        costo: 352.98
+      },
+      {
+        id_orden: 32,
+        fecha: ISODate("2026-07-27T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 570.49
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 527.04
+    total_mantenimientos: 2,
+    gasto_acumulado: 923.47
   },
   {
     _id: 13,
@@ -468,7 +515,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 13,
       frecuencia: "anual",
-      proxima_fecha: ISODate("2026-12-27T00:00:00Z"),
+      proxima_fecha: ISODate("2027-06-22T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -477,24 +524,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 19,
+        id_orden: 35,
         fecha: ISODate("2026-08-10T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Reparación correctiva",
-        costo: 917.98
+        costo: 959.25
       },
       {
         id_orden: 20,
-        fecha: ISODate("2026-06-24T00:00:00Z"),
+        fecha: ISODate("2026-06-22T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Mantenimiento de tablero eléctrico",
-        costo: 566.6
+        costo: 613.24
       }
     ],
     total_mantenimientos: 2,
-    gasto_acumulado: 1484.58
+    gasto_acumulado: 1572.49
   },
   {
     _id: 14,
@@ -522,16 +569,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 21,
-        fecha: ISODate("2026-09-08T00:00:00Z"),
-        tipo: "correctivo",
+        id_orden: 58,
+        fecha: ISODate("2026-11-07T00:00:00Z"),
+        tipo: "preventivo",
         proveedor: "Ascensores Andinos S.A.C.",
-        servicio: "Reparación correctiva",
-        costo: 601.92
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 415.56
+      },
+      {
+        id_orden: 53,
+        fecha: ISODate("2026-10-08T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 438.31
+      },
+      {
+        id_orden: 44,
+        fecha: ISODate("2026-09-08T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 390.9
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 601.92
+    total_mantenimientos: 7,
+    gasto_acumulado: 3904.25
   },
   {
     _id: 15,
@@ -549,7 +612,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 15,
       frecuencia: "semestral",
-      proxima_fecha: ISODate("2027-01-04T00:00:00Z"),
+      proxima_fecha: ISODate("2026-12-25T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -560,23 +623,15 @@ db.equipos.insertMany([
     ultimos_mantenimientos: [
       {
         id_orden: 22,
-        fecha: ISODate("2026-08-20T00:00:00Z"),
-        tipo: "preventivo",
-        proveedor: "Protección Contra Incendios del Perú S.A.C.",
-        servicio: "Inspección de sistema contra incendios",
-        costo: 1452.5
-      },
-      {
-        id_orden: 23,
         fecha: ISODate("2026-06-25T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Protección Contra Incendios del Perú S.A.C.",
         servicio: "Inspección de sistema contra incendios",
-        costo: 1370.45
+        costo: 905.98
       }
     ],
-    total_mantenimientos: 2,
-    gasto_acumulado: 2822.95
+    total_mantenimientos: 1,
+    gasto_acumulado: 905.98
   },
   {
     _id: 16,
@@ -603,16 +658,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 24,
-        fecha: ISODate("2026-10-24T00:00:00Z"),
+        id_orden: 18,
+        fecha: ISODate("2026-06-19T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Limpieza y desinfección de cisterna",
-        costo: 435.97
+        costo: 476.58
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 435.97
+    gasto_acumulado: 476.58
   },
   {
     _id: 17,
@@ -639,16 +694,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 26,
-        fecha: ISODate("2026-08-23T00:00:00Z"),
+        id_orden: 46,
+        fecha: ISODate("2026-09-07T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 478.55
+      },
+      {
+        id_orden: 40,
+        fecha: ISODate("2026-08-22T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Reparación correctiva",
-        costo: 363.86
+        costo: 699.23
+      },
+      {
+        id_orden: 13,
+        fecha: ISODate("2026-06-09T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 397.85
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 363.86
+    total_mantenimientos: 3,
+    gasto_acumulado: 1575.63
   },
   {
     _id: 18,
@@ -666,7 +737,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 18,
       frecuencia: "anual",
-      proxima_fecha: ISODate("2027-01-12T00:00:00Z"),
+      proxima_fecha: ISODate("2027-06-15T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -675,16 +746,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 27,
-        fecha: ISODate("2026-06-17T00:00:00Z"),
+        id_orden: 16,
+        fecha: ISODate("2026-06-16T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Mantenimiento de tablero eléctrico",
-        costo: 595.91
+        costo: 675.74
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 595.91
+    gasto_acumulado: 675.74
   },
   {
     _id: 19,
@@ -702,7 +773,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 19,
       frecuencia: "mensual",
-      proxima_fecha: ISODate("2026-10-18T00:00:00Z"),
+      proxima_fecha: ISODate("2026-08-18T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -712,24 +783,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 29,
+        id_orden: 28,
+        fecha: ISODate("2026-07-20T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 432.25
+      },
+      {
+        id_orden: 17,
+        fecha: ISODate("2026-06-18T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 672.66
+      },
+      {
+        id_orden: 5,
         fecha: ISODate("2026-05-14T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "Ascensores Andinos S.A.C.",
         servicio: "Reparación correctiva",
-        costo: 615.4
-      },
-      {
-        id_orden: 28,
-        fecha: ISODate("2026-05-06T00:00:00Z"),
-        tipo: "correctivo",
-        proveedor: "Juan Pérez Gamarra",
-        servicio: "Reparación correctiva",
-        costo: 677.5
+        costo: 732.9
       }
     ],
-    total_mantenimientos: 2,
-    gasto_acumulado: 1292.9
+    total_mantenimientos: 4,
+    gasto_acumulado: 2731.22
   },
   {
     _id: 20,
@@ -757,16 +836,16 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 30,
-        fecha: ISODate("2026-06-22T00:00:00Z"),
+        id_orden: 10,
+        fecha: ISODate("2026-06-04T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Protección Contra Incendios del Perú S.A.C.",
         servicio: "Inspección de sistema contra incendios",
-        costo: 815.78
+        costo: 854.54
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 815.78
+    gasto_acumulado: 854.54
   },
   {
     _id: 21,
@@ -793,16 +872,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 31,
-        fecha: ISODate("2026-07-22T00:00:00Z"),
+        id_orden: 51,
+        fecha: ISODate("2026-09-22T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Reparación correctiva",
-        costo: 776.5
+        costo: 840.81
+      },
+      {
+        id_orden: 29,
+        fecha: ISODate("2026-07-21T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Limpieza y desinfección de cisterna",
+        costo: 533.72
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 776.5
+    total_mantenimientos: 2,
+    gasto_acumulado: 1374.53
   },
   {
     _id: 22,
@@ -820,7 +907,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 22,
       frecuencia: "trimestral",
-      proxima_fecha: ISODate("2026-10-20T00:00:00Z"),
+      proxima_fecha: ISODate("2026-11-20T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -829,16 +916,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 33,
-        fecha: ISODate("2026-06-06T00:00:00Z"),
+        id_orden: 39,
+        fecha: ISODate("2026-08-20T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "HidroServicios Lima E.I.R.L.",
         servicio: "Revisión de bombas de agua",
-        costo: 329.62
+        costo: 414.95
+      },
+      {
+        id_orden: 8,
+        fecha: ISODate("2026-05-20T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "HidroServicios Lima E.I.R.L.",
+        servicio: "Revisión de bombas de agua",
+        costo: 362.13
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 329.62
+    total_mantenimientos: 2,
+    gasto_acumulado: 777.08
   },
   {
     _id: 23,
@@ -856,7 +951,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 23,
       frecuencia: "anual",
-      proxima_fecha: ISODate("2026-10-16T00:00:00Z"),
+      proxima_fecha: ISODate("2027-09-12T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -865,24 +960,24 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 35,
+        id_orden: 47,
         fecha: ISODate("2026-09-14T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Juan Pérez Gamarra",
         servicio: "Mantenimiento de tablero eléctrico",
-        costo: 719.88
+        costo: 557.08
       },
       {
-        id_orden: 34,
+        id_orden: 41,
         fecha: ISODate("2026-08-25T00:00:00Z"),
         tipo: "correctivo",
         proveedor: "ElectroMant Técnicos S.R.L.",
         servicio: "Reparación correctiva",
-        costo: 527.14
+        costo: 1086.35
       }
     ],
     total_mantenimientos: 2,
-    gasto_acumulado: 1247.02
+    gasto_acumulado: 1643.43
   },
   {
     _id: 24,
@@ -900,7 +995,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 24,
       frecuencia: "mensual",
-      proxima_fecha: ISODate("2027-01-22T00:00:00Z"),
+      proxima_fecha: ISODate("2026-11-24T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -910,16 +1005,32 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 36,
-        fecha: ISODate("2026-05-27T00:00:00Z"),
+        id_orden: 56,
+        fecha: ISODate("2026-10-26T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Ascensores Andinos S.A.C.",
         servicio: "Mantenimiento preventivo de ascensor",
-        costo: 1005.45
+        costo: 493.18
+      },
+      {
+        id_orden: 52,
+        fecha: ISODate("2026-09-26T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 472.46
+      },
+      {
+        id_orden: 42,
+        fecha: ISODate("2026-08-24T00:00:00Z"),
+        tipo: "preventivo",
+        proveedor: "Ascensores Andinos S.A.C.",
+        servicio: "Mantenimiento preventivo de ascensor",
+        costo: 677.88
       }
     ],
-    total_mantenimientos: 1,
-    gasto_acumulado: 1005.45
+    total_mantenimientos: 6,
+    gasto_acumulado: 2968.95
   },
   {
     _id: 25,
@@ -937,7 +1048,7 @@ db.equipos.insertMany([
     plan: {
       id_plan: 25,
       frecuencia: "semestral",
-      proxima_fecha: ISODate("2026-12-14T00:00:00Z"),
+      proxima_fecha: ISODate("2027-01-27T00:00:00Z"),
       tipo_mantenimiento: "preventivo"
     },
     especificaciones: {
@@ -947,63 +1058,119 @@ db.equipos.insertMany([
     },
     ultimos_mantenimientos: [
       {
-        id_orden: 38,
+        id_orden: 33,
         fecha: ISODate("2026-07-27T00:00:00Z"),
         tipo: "preventivo",
         proveedor: "Protección Contra Incendios del Perú S.A.C.",
         servicio: "Inspección de sistema contra incendios",
-        costo: 1481.6
+        costo: 1091.67
       }
     ],
     total_mantenimientos: 1,
-    gasto_acumulado: 1481.6
+    gasto_acumulado: 1091.67
   }
 ]);
 
 db.reportes_servicio.insertMany([
   {
-    id_orden: 2,
-    id_equipo: 1,
-    equipo: "Cisterna",
+    id_orden: 1,
+    id_equipo: 5,
+    equipo: "Sistema contra incendios",
     edificio: "Residencial Los Olivos",
     proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
+      id_proveedor: 3,
+      razon_social: "Protección Contra Incendios del Perú S.A.C.",
+      ruc: "20523698743"
     },
-    tipo_servicio: "Limpieza y desinfección de cisterna",
-    fecha_finalizacion: ISODate("2026-07-10T00:00:00Z"),
+    tipo_servicio: "Inspección de sistema contra incendios",
+    fecha_finalizacion: ISODate("2026-05-04T00:00:00Z"),
     tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987002742"
+      nombre: "Miguel Torres",
+      telefono: "987001371"
     },
     checklist: [
       {
-        item: "Vaciado",
+        item: "Presión de red",
         resultado: "conforme"
       },
       {
-        item: "Limpieza de paredes",
+        item: "Mangueras",
         resultado: "conforme"
       },
       {
-        item: "Desinfección con cloro",
+        item: "Extintores",
         resultado: "observado",
         observacion: "Requiere ajuste en próxima visita"
       },
       {
-        item: "Tapa hermética",
+        item: "Señalización",
         resultado: "conforme"
       },
       {
-        item: "Análisis de cloro residual",
+        item: "Luces de emergencia",
         resultado: "observado",
         observacion: "Desgaste visible, programar cambio"
       }
     ],
     mediciones: {
-      cloro_residual_ppm: 0.63
+      presion_red_psi: 90
     },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_1/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_1/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1001",
+        categoria: "mano de obra",
+        monto: 962.38
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-05-04T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 2,
+    id_equipo: 3,
+    equipo: "Tablero eléctrico",
+    edificio: "Residencial Los Olivos",
+    proveedor: {
+      id_proveedor: 4,
+      razon_social: "ElectroMant Técnicos S.R.L.",
+      ruc: "20534567894"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-05-04T00:00:00Z"),
+    tecnico: {
+      nombre: "Raúl Chávez",
+      telefono: "987002742"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
     evidencias: [
       {
         tipo: "foto",
@@ -1018,32 +1185,230 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1001",
+        comprobante: "F001-1002",
         categoria: "mano de obra",
-        monto: 504.39
+        monto: 807.67
+      },
+      {
+        comprobante: "F001-1003",
+        categoria: "repuestos",
+        monto: 317.77
       }
     ],
     conformidad: {
       firmado_por: "Conserje Olivos",
       cargo: "conserje",
-      fecha: ISODate("2026-07-10T00:00:00Z")
+      fecha: ISODate("2026-05-04T00:00:00Z")
     }
   },
   {
     id_orden: 3,
-    id_equipo: 2,
-    equipo: "Bomba de agua",
+    id_equipo: 19,
+    equipo: "Ascensor",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 5,
+      razon_social: "Juan Pérez Gamarra",
+      ruc: "10456789125"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-05-04T00:00:00Z"),
+    tecnico: {
+      nombre: "Jorge Vílchez",
+      telefono: "987004113"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_3/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_3/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_3/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1004",
+        categoria: "mano de obra",
+        monto: 666.3
+      },
+      {
+        comprobante: "F001-1005",
+        categoria: "repuestos",
+        monto: 227.11
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-05-04T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 4,
+    id_equipo: 1,
+    equipo: "Cisterna",
     edificio: "Residencial Los Olivos",
     proveedor: {
       id_proveedor: 2,
       razon_social: "HidroServicios Lima E.I.R.L.",
       ruc: "20512378962"
     },
-    tipo_servicio: "Revisión de bombas de agua",
-    fecha_finalizacion: ISODate("2026-06-05T00:00:00Z"),
+    tipo_servicio: "Limpieza y desinfección de cisterna",
+    fecha_finalizacion: ISODate("2026-05-11T00:00:00Z"),
     tecnico: {
       nombre: "Pedro Quispe",
-      telefono: "987004113"
+      telefono: "987005484"
+    },
+    checklist: [
+      {
+        item: "Vaciado",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Limpieza de paredes",
+        resultado: "conforme"
+      },
+      {
+        item: "Desinfección con cloro",
+        resultado: "conforme"
+      },
+      {
+        item: "Tapa hermética",
+        resultado: "conforme"
+      },
+      {
+        item: "Análisis de cloro residual",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      cloro_residual_ppm: 1.02
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_4/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_4/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1006",
+        categoria: "mano de obra",
+        monto: 564.98
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-05-11T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 5,
+    id_equipo: 19,
+    equipo: "Ascensor",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-05-14T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987006855"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_5/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_5/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1007",
+        categoria: "mano de obra",
+        monto: 573.02
+      },
+      {
+        comprobante: "F001-1008",
+        categoria: "repuestos",
+        monto: 159.88
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-05-14T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 6,
+    id_equipo: 7,
+    equipo: "Bomba de agua",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-05-15T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987008226"
     },
     checklist: [
       {
@@ -1065,177 +1430,188 @@ db.reportes_servicio.insertMany([
     ],
     mediciones: {
       presion_psi: 50,
-      amperaje_a: 6.3
+      amperaje_a: 6.7
     },
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_3/antes.jpg",
+        url: "https://evidencias.condotrack.pe/orden_6/antes.jpg",
         descripcion: "Estado inicial"
       },
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_3/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1002",
-        categoria: "mano de obra",
-        monto: 379.39
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Olivos",
-      cargo: "conserje",
-      fecha: ISODate("2026-06-05T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 4,
-    id_equipo: 3,
-    equipo: "Tablero eléctrico",
-    edificio: "Residencial Los Olivos",
-    proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
-    },
-    tipo_servicio: "Mantenimiento de tablero eléctrico",
-    fecha_finalizacion: ISODate("2026-07-26T00:00:00Z"),
-    tecnico: {
-      nombre: "Raúl Chávez",
-      telefono: "987005484"
-    },
-    checklist: [
-      {
-        item: "Ajuste de borneras",
-        resultado: "conforme"
-      },
-      {
-        item: "Termografía",
-        resultado: "observado",
-        observacion: "Se recomienda reemplazo en 3 meses"
-      },
-      {
-        item: "Interruptores diferenciales",
-        resultado: "conforme"
-      },
-      {
-        item: "Puesta a tierra",
-        resultado: "no aplica"
-      }
-    ],
-    mediciones: {
-      temperatura_max_c: 42,
-      resistencia_tierra_ohm: 4.6
-    },
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_4/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_4/despues.jpg",
+        url: "https://evidencias.condotrack.pe/orden_6/despues.jpg",
         descripcion: "Trabajo terminado"
       },
       {
         tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_4/informe.pdf",
+        url: "https://evidencias.condotrack.pe/orden_6/informe.pdf",
         descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1003",
+        comprobante: "F001-1009",
         categoria: "mano de obra",
-        monto: 620.12
+        monto: 396.88
       },
       {
-        comprobante: "F001-1004",
+        comprobante: "F001-1010",
         categoria: "repuestos",
-        monto: 162.67
+        monto: 112.03
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Olivos",
+      firmado_por: "Conserje Martín",
       cargo: "conserje",
-      fecha: ISODate("2026-07-26T00:00:00Z")
+      fecha: ISODate("2026-05-15T00:00:00Z")
     }
   },
   {
-    id_orden: 5,
-    id_equipo: 3,
-    equipo: "Tablero eléctrico",
-    edificio: "Residencial Los Olivos",
+    id_orden: 7,
+    id_equipo: 11,
+    equipo: "Cisterna",
+    edificio: "Torre Miraflores Park",
     proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
     },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-05-06T00:00:00Z"),
+    tipo_servicio: "Limpieza y desinfección de cisterna",
+    fecha_finalizacion: ISODate("2026-05-19T00:00:00Z"),
     tecnico: {
-      nombre: "Raúl Chávez",
-      telefono: "987006855"
+      nombre: "Pedro Quispe",
+      telefono: "987009597"
     },
     checklist: [
       {
-        item: "Diagnóstico de falla",
+        item: "Vaciado",
         resultado: "conforme"
       },
       {
-        item: "Cambio de pieza",
+        item: "Limpieza de paredes",
         resultado: "conforme"
       },
       {
-        item: "Prueba de funcionamiento",
+        item: "Desinfección con cloro",
+        resultado: "conforme"
+      },
+      {
+        item: "Tapa hermética",
+        resultado: "conforme"
+      },
+      {
+        item: "Análisis de cloro residual",
         resultado: "conforme"
       }
     ],
+    mediciones: {
+      cloro_residual_ppm: 0.56
+    },
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_5/antes.jpg",
+        url: "https://evidencias.condotrack.pe/orden_7/antes.jpg",
         descripcion: "Estado inicial"
       },
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_5/despues.jpg",
+        url: "https://evidencias.condotrack.pe/orden_7/despues.jpg",
         descripcion: "Trabajo terminado"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1005",
+        comprobante: "F001-1011",
         categoria: "mano de obra",
-        monto: 561.11
+        monto: 503.3
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Olivos",
+      firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-05-06T00:00:00Z")
+      fecha: ISODate("2026-05-19T00:00:00Z")
     }
   },
   {
-    id_orden: 6,
-    id_equipo: 4,
+    id_orden: 8,
+    id_equipo: 22,
+    equipo: "Bomba de agua",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-05-20T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987010968"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "conforme"
+      },
+      {
+        item: "Presostato",
+        resultado: "conforme"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      }
+    ],
+    mediciones: {
+      presion_psi: 55,
+      amperaje_a: 6.5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_8/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_8/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1012",
+        categoria: "mano de obra",
+        monto: 362.13
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-05-20T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 9,
+    id_equipo: 24,
     equipo: "Ascensor",
-    edificio: "Residencial Los Olivos",
+    edificio: "Condominio Villa Surco",
     proveedor: {
       id_proveedor: 1,
       razon_social: "Ascensores Andinos S.A.C.",
       ruc: "20498765431"
     },
     tipo_servicio: "Mantenimiento preventivo de ascensor",
-    fecha_finalizacion: ISODate("2026-07-07T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-05-26T00:00:00Z"),
     tecnico: {
       nombre: "Luis Huamán",
-      telefono: "987008226"
+      telefono: "987012339"
     },
     checklist: [
       {
@@ -1260,58 +1636,59 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      nivelacion_mm: 3
+      nivelacion_mm: 2
     },
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_6/antes.jpg",
+        url: "https://evidencias.condotrack.pe/orden_9/antes.jpg",
         descripcion: "Estado inicial"
       },
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_6/despues.jpg",
+        url: "https://evidencias.condotrack.pe/orden_9/despues.jpg",
         descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_9/informe.pdf",
+        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1006",
+        comprobante: "F001-1013",
         categoria: "mano de obra",
-        monto: 623.98
-      },
-      {
-        comprobante: "F001-1007",
-        categoria: "repuestos",
-        monto: 320.06
+        monto: 387.22
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Olivos",
+      firmado_por: "Conserje Surco",
       cargo: "conserje",
-      fecha: ISODate("2026-07-07T00:00:00Z")
+      fecha: ISODate("2026-05-26T00:00:00Z")
     }
   },
   {
-    id_orden: 7,
-    id_equipo: 5,
+    id_orden: 10,
+    id_equipo: 20,
     equipo: "Sistema contra incendios",
-    edificio: "Residencial Los Olivos",
+    edificio: "Edificio Las Palmeras",
     proveedor: {
       id_proveedor: 3,
       razon_social: "Protección Contra Incendios del Perú S.A.C.",
       ruc: "20523698743"
     },
     tipo_servicio: "Inspección de sistema contra incendios",
-    fecha_finalizacion: ISODate("2026-10-05T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-06-04T00:00:00Z"),
     tecnico: {
       nombre: "Miguel Torres",
-      telefono: "987009597"
+      telefono: "987013710"
     },
     checklist: [
       {
         item: "Presión de red",
-        resultado: "conforme"
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
       },
       {
         item: "Mangueras",
@@ -1336,127 +1713,6 @@ db.reportes_servicio.insertMany([
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_7/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_7/despues.jpg",
-        descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_7/informe.pdf",
-        descripcion: "Informe técnico"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1008",
-        categoria: "mano de obra",
-        monto: 1077.19
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Olivos",
-      cargo: "conserje",
-      fecha: ISODate("2026-10-05T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 9,
-    id_equipo: 6,
-    equipo: "Cisterna",
-    edificio: "Condominio Parque San Martín",
-    proveedor: {
-      id_proveedor: 5,
-      razon_social: "Juan Pérez Gamarra",
-      ruc: "10456789125"
-    },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-09-17T00:00:00Z"),
-    tecnico: {
-      nombre: "Jorge Vílchez",
-      telefono: "987012339"
-    },
-    checklist: [
-      {
-        item: "Diagnóstico de falla",
-        resultado: "conforme"
-      },
-      {
-        item: "Cambio de pieza",
-        resultado: "conforme"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "conforme"
-      }
-    ],
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_9/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_9/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1009",
-        categoria: "mano de obra",
-        monto: 500.0
-      },
-      {
-        comprobante: "F001-1010",
-        categoria: "repuestos",
-        monto: 212.19
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Martín",
-      cargo: "conserje",
-      fecha: ISODate("2026-09-17T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 10,
-    id_equipo: 7,
-    equipo: "Bomba de agua",
-    edificio: "Condominio Parque San Martín",
-    proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
-    },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-07-18T00:00:00Z"),
-    tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987013710"
-    },
-    checklist: [
-      {
-        item: "Diagnóstico de falla",
-        resultado: "no aplica"
-      },
-      {
-        item: "Cambio de pieza",
-        resultado: "no aplica"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "observado",
-        observacion: "Se recomienda reemplazo en 3 meses"
-      }
-    ],
-    evidencias: [
-      {
-        tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_10/antes.jpg",
         descripcion: "Estado inicial"
       },
@@ -1468,32 +1724,171 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1011",
+        comprobante: "F001-1014",
         categoria: "mano de obra",
-        monto: 351.15
+        monto: 854.54
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Martín",
+      firmado_por: "Conserje Palmeras",
       cargo: "conserje",
-      fecha: ISODate("2026-07-18T00:00:00Z")
+      fecha: ISODate("2026-06-04T00:00:00Z")
     }
   },
   {
     id_orden: 11,
-    id_equipo: 7,
+    id_equipo: 2,
     equipo: "Bomba de agua",
-    edificio: "Condominio Parque San Martín",
+    edificio: "Residencial Los Olivos",
     proveedor: {
       id_proveedor: 2,
       razon_social: "HidroServicios Lima E.I.R.L.",
       ruc: "20512378962"
     },
     tipo_servicio: "Revisión de bombas de agua",
-    fecha_finalizacion: ISODate("2026-10-25T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-06-05T00:00:00Z"),
     tecnico: {
       nombre: "Pedro Quispe",
       telefono: "987015081"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "no aplica"
+      },
+      {
+        item: "Presostato",
+        resultado: "conforme"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      presion_psi: 55,
+      amperaje_a: 6.4
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_11/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_11/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1015",
+        categoria: "mano de obra",
+        monto: 412.99
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-05T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 12,
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-06-08T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987016452"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_12/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_12/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_12/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1016",
+        categoria: "mano de obra",
+        monto: 499.21
+      },
+      {
+        comprobante: "F001-1017",
+        categoria: "repuestos",
+        monto: 177.76
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-08T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 13,
+    id_equipo: 17,
+    equipo: "Bomba de agua",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-06-09T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987017823"
     },
     checklist: [
       {
@@ -1514,128 +1909,49 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      presion_psi: 55,
-      amperaje_a: 7.5
+      presion_psi: 50,
+      amperaje_a: 6.4
     },
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_11/antes.jpg",
+        url: "https://evidencias.condotrack.pe/orden_13/antes.jpg",
         descripcion: "Estado inicial"
       },
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_11/despues.jpg",
-        descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_11/informe.pdf",
-        descripcion: "Informe técnico"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1012",
-        categoria: "mano de obra",
-        monto: 390.93
-      },
-      {
-        comprobante: "F001-1013",
-        categoria: "repuestos",
-        monto: 206.43
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Martín",
-      cargo: "conserje",
-      fecha: ISODate("2026-10-25T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 12,
-    id_equipo: 8,
-    equipo: "Tablero eléctrico",
-    edificio: "Condominio Parque San Martín",
-    proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
-    },
-    tipo_servicio: "Mantenimiento de tablero eléctrico",
-    fecha_finalizacion: ISODate("2026-10-17T00:00:00Z"),
-    tecnico: {
-      nombre: "Raúl Chávez",
-      telefono: "987016452"
-    },
-    checklist: [
-      {
-        item: "Ajuste de borneras",
-        resultado: "conforme"
-      },
-      {
-        item: "Termografía",
-        resultado: "observado",
-        observacion: "Requiere ajuste en próxima visita"
-      },
-      {
-        item: "Interruptores diferenciales",
-        resultado: "conforme"
-      },
-      {
-        item: "Puesta a tierra",
-        resultado: "conforme"
-      }
-    ],
-    mediciones: {
-      temperatura_max_c: 55,
-      resistencia_tierra_ohm: 2.0
-    },
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_12/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_12/despues.jpg",
+        url: "https://evidencias.condotrack.pe/orden_13/despues.jpg",
         descripcion: "Trabajo terminado"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1014",
+        comprobante: "F001-1018",
         categoria: "mano de obra",
-        monto: 508.29
-      },
-      {
-        comprobante: "F001-1015",
-        categoria: "repuestos",
-        monto: 213.42
+        monto: 397.85
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Martín",
+      firmado_por: "Conserje Palmeras",
       cargo: "conserje",
-      fecha: ISODate("2026-10-17T00:00:00Z")
+      fecha: ISODate("2026-06-09T00:00:00Z")
     }
   },
   {
-    id_orden: 13,
-    id_equipo: 9,
+    id_orden: 14,
+    id_equipo: 4,
     equipo: "Ascensor",
-    edificio: "Condominio Parque San Martín",
+    edificio: "Residencial Los Olivos",
     proveedor: {
-      id_proveedor: 5,
-      razon_social: "Juan Pérez Gamarra",
-      ruc: "10456789125"
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
     },
     tipo_servicio: "Mantenimiento preventivo de ascensor",
-    fecha_finalizacion: ISODate("2026-10-14T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-06-14T00:00:00Z"),
     tecnico: {
-      nombre: "Jorge Vílchez",
-      telefono: "987017823"
+      nombre: "Luis Huamán",
+      telefono: "987019194"
     },
     checklist: [
       {
@@ -1644,8 +1960,7 @@ db.reportes_servicio.insertMany([
       },
       {
         item: "Cables de tracción",
-        resultado: "observado",
-        observacion: "Requiere ajuste en próxima visita"
+        resultado: "conforme"
       },
       {
         item: "Puertas de cabina",
@@ -1666,66 +1981,6 @@ db.reportes_servicio.insertMany([
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_13/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_13/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1016",
-        categoria: "mano de obra",
-        monto: 650.86
-      },
-      {
-        comprobante: "F001-1017",
-        categoria: "repuestos",
-        monto: 386.16
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Martín",
-      cargo: "conserje",
-      fecha: ISODate("2026-10-14T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 14,
-    id_equipo: 9,
-    equipo: "Ascensor",
-    edificio: "Condominio Parque San Martín",
-    proveedor: {
-      id_proveedor: 5,
-      razon_social: "Juan Pérez Gamarra",
-      ruc: "10456789125"
-    },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-06-22T00:00:00Z"),
-    tecnico: {
-      nombre: "Jorge Vílchez",
-      telefono: "987019194"
-    },
-    checklist: [
-      {
-        item: "Diagnóstico de falla",
-        resultado: "conforme"
-      },
-      {
-        item: "Cambio de pieza",
-        resultado: "conforme"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "conforme"
-      }
-    ],
-    evidencias: [
-      {
-        tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_14/antes.jpg",
         descripcion: "Estado inicial"
       },
@@ -1733,250 +1988,113 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_14/despues.jpg",
         descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_14/informe.pdf",
-        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1018",
-        categoria: "mano de obra",
-        monto: 704.0
-      },
-      {
         comprobante: "F001-1019",
-        categoria: "repuestos",
-        monto: 366.39
+        categoria: "mano de obra",
+        monto: 420.86
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Martín",
+      firmado_por: "Conserje Olivos",
       cargo: "conserje",
-      fecha: ISODate("2026-06-22T00:00:00Z")
+      fecha: ISODate("2026-06-14T00:00:00Z")
     }
   },
   {
-    id_orden: 17,
-    id_equipo: 11,
-    equipo: "Cisterna",
-    edificio: "Torre Miraflores Park",
+    id_orden: 15,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
     proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
     },
-    tipo_servicio: "Limpieza y desinfección de cisterna",
-    fecha_finalizacion: ISODate("2026-07-07T00:00:00Z"),
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-06-15T00:00:00Z"),
     tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987023307"
+      nombre: "Luis Huamán",
+      telefono: "987020565"
     },
     checklist: [
       {
-        item: "Vaciado",
+        item: "Frenos",
         resultado: "conforme"
       },
       {
-        item: "Limpieza de paredes",
+        item: "Cables de tracción",
         resultado: "conforme"
       },
       {
-        item: "Desinfección con cloro",
+        item: "Puertas de cabina",
         resultado: "no aplica"
       },
       {
-        item: "Tapa hermética",
+        item: "Botonera",
         resultado: "conforme"
       },
       {
-        item: "Análisis de cloro residual",
-        resultado: "conforme"
+        item: "Prueba de paracaídas",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
       }
     ],
     mediciones: {
-      cloro_residual_ppm: 0.67
+      nivelacion_mm: 3
     },
     evidencias: [
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_17/antes.jpg",
+        url: "https://evidencias.condotrack.pe/orden_15/antes.jpg",
         descripcion: "Estado inicial"
       },
       {
         tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_17/despues.jpg",
+        url: "https://evidencias.condotrack.pe/orden_15/despues.jpg",
         descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_15/informe.pdf",
+        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
         comprobante: "F001-1020",
         categoria: "mano de obra",
-        monto: 481.54
+        monto: 440.58
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Park",
+      firmado_por: "Conserje Martín",
       cargo: "conserje",
-      fecha: ISODate("2026-07-07T00:00:00Z")
+      fecha: ISODate("2026-06-15T00:00:00Z")
     }
   },
   {
-    id_orden: 18,
-    id_equipo: 12,
-    equipo: "Bomba de agua",
-    edificio: "Torre Miraflores Park",
-    proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
-    },
-    tipo_servicio: "Revisión de bombas de agua",
-    fecha_finalizacion: ISODate("2026-07-25T00:00:00Z"),
-    tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987024678"
-    },
-    checklist: [
-      {
-        item: "Sellos mecánicos",
-        resultado: "conforme"
-      },
-      {
-        item: "Rodamientos",
-        resultado: "conforme"
-      },
-      {
-        item: "Presostato",
-        resultado: "conforme"
-      },
-      {
-        item: "Ruido y vibración",
-        resultado: "conforme"
-      }
-    ],
-    mediciones: {
-      presion_psi: 55,
-      amperaje_a: 6.4
-    },
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_18/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_18/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1021",
-        categoria: "mano de obra",
-        monto: 402.64
-      },
-      {
-        comprobante: "F001-1022",
-        categoria: "repuestos",
-        monto: 124.4
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Park",
-      cargo: "conserje",
-      fecha: ISODate("2026-07-25T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 19,
-    id_equipo: 13,
+    id_orden: 16,
+    id_equipo: 18,
     equipo: "Tablero eléctrico",
-    edificio: "Torre Miraflores Park",
-    proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
-    },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-08-10T00:00:00Z"),
-    tecnico: {
-      nombre: "Raúl Chávez",
-      telefono: "987026049"
-    },
-    checklist: [
-      {
-        item: "Diagnóstico de falla",
-        resultado: "conforme"
-      },
-      {
-        item: "Cambio de pieza",
-        resultado: "no aplica"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "conforme"
-      }
-    ],
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_19/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_19/despues.jpg",
-        descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_19/informe.pdf",
-        descripcion: "Informe técnico"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1023",
-        categoria: "mano de obra",
-        monto: 612.4
-      },
-      {
-        comprobante: "F001-1024",
-        categoria: "repuestos",
-        monto: 305.58
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Park",
-      cargo: "conserje",
-      fecha: ISODate("2026-08-10T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 20,
-    id_equipo: 13,
-    equipo: "Tablero eléctrico",
-    edificio: "Torre Miraflores Park",
+    edificio: "Edificio Las Palmeras",
     proveedor: {
       id_proveedor: 4,
       razon_social: "ElectroMant Técnicos S.R.L.",
       ruc: "20534567894"
     },
     tipo_servicio: "Mantenimiento de tablero eléctrico",
-    fecha_finalizacion: ISODate("2026-06-24T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-06-16T00:00:00Z"),
     tecnico: {
       nombre: "Raúl Chávez",
-      telefono: "987027420"
+      telefono: "987021936"
     },
     checklist: [
       {
         item: "Ajuste de borneras",
-        resultado: "conforme"
+        resultado: "no aplica"
       },
       {
         item: "Termografía",
@@ -1992,8 +2110,280 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      temperatura_max_c: 38,
-      resistencia_tierra_ohm: 3.1
+      temperatura_max_c: 55,
+      resistencia_tierra_ohm: 4.6
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_16/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_16/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1021",
+        categoria: "mano de obra",
+        monto: 506.35
+      },
+      {
+        comprobante: "F001-1022",
+        categoria: "repuestos",
+        monto: 169.39
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-16T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 17,
+    id_equipo: 19,
+    equipo: "Ascensor",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-06-18T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987023307"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "no aplica"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_17/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_17/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1023",
+        categoria: "mano de obra",
+        monto: 465.83
+      },
+      {
+        comprobante: "F001-1024",
+        categoria: "repuestos",
+        monto: 206.83
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-18T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 18,
+    id_equipo: 16,
+    equipo: "Cisterna",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Limpieza y desinfección de cisterna",
+    fecha_finalizacion: ISODate("2026-06-19T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987024678"
+    },
+    checklist: [
+      {
+        item: "Vaciado",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Limpieza de paredes",
+        resultado: "conforme"
+      },
+      {
+        item: "Desinfección con cloro",
+        resultado: "conforme"
+      },
+      {
+        item: "Tapa hermética",
+        resultado: "conforme"
+      },
+      {
+        item: "Análisis de cloro residual",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      cloro_residual_ppm: 0.92
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_18/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_18/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_18/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1025",
+        categoria: "mano de obra",
+        monto: 476.58
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-19T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 19,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 5,
+      razon_social: "Juan Pérez Gamarra",
+      ruc: "10456789125"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-06-21T00:00:00Z"),
+    tecnico: {
+      nombre: "Jorge Vílchez",
+      telefono: "987026049"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "no aplica"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_19/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_19/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1026",
+        categoria: "mano de obra",
+        monto: 649.37
+      },
+      {
+        comprobante: "F001-1027",
+        categoria: "repuestos",
+        monto: 222.41
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-06-21T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 20,
+    id_equipo: 13,
+    equipo: "Tablero eléctrico",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 4,
+      razon_social: "ElectroMant Técnicos S.R.L.",
+      ruc: "20534567894"
+    },
+    tipo_servicio: "Mantenimiento de tablero eléctrico",
+    fecha_finalizacion: ISODate("2026-06-22T00:00:00Z"),
+    tecnico: {
+      nombre: "Raúl Chávez",
+      telefono: "987027420"
+    },
+    checklist: [
+      {
+        item: "Ajuste de borneras",
+        resultado: "conforme"
+      },
+      {
+        item: "Termografía",
+        resultado: "conforme"
+      },
+      {
+        item: "Interruptores diferenciales",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Puesta a tierra",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      temperatura_max_c: 42,
+      resistencia_tierra_ohm: 5.6
     },
     evidencias: [
       {
@@ -2009,48 +2399,59 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1025",
+        comprobante: "F001-1028",
         categoria: "mano de obra",
-        monto: 566.6
+        monto: 613.24
       }
     ],
     conformidad: {
       firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-06-24T00:00:00Z")
+      fecha: ISODate("2026-06-22T00:00:00Z")
     }
   },
   {
     id_orden: 21,
-    id_equipo: 14,
+    id_equipo: 24,
     equipo: "Ascensor",
-    edificio: "Torre Miraflores Park",
+    edificio: "Condominio Villa Surco",
     proveedor: {
       id_proveedor: 1,
       razon_social: "Ascensores Andinos S.A.C.",
       ruc: "20498765431"
     },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-09-08T00:00:00Z"),
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-06-24T00:00:00Z"),
     tecnico: {
       nombre: "Luis Huamán",
       telefono: "987028791"
     },
     checklist: [
       {
-        item: "Diagnóstico de falla",
-        resultado: "no aplica"
-      },
-      {
-        item: "Cambio de pieza",
+        item: "Frenos",
         resultado: "observado",
-        observacion: "Requiere ajuste en próxima visita"
+        observacion: "Desgaste visible, programar cambio"
       },
       {
-        item: "Prueba de funcionamiento",
-        resultado: "no aplica"
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
       }
     ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
     evidencias: [
       {
         tipo: "foto",
@@ -2061,19 +2462,24 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_21/despues.jpg",
         descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_21/informe.pdf",
+        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1026",
+        comprobante: "F001-1029",
         categoria: "mano de obra",
-        monto: 601.92
+        monto: 421.72
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Park",
+      firmado_por: "Conserje Surco",
       cargo: "conserje",
-      fecha: ISODate("2026-09-08T00:00:00Z")
+      fecha: ISODate("2026-06-24T00:00:00Z")
     }
   },
   {
@@ -2087,7 +2493,7 @@ db.reportes_servicio.insertMany([
       ruc: "20523698743"
     },
     tipo_servicio: "Inspección de sistema contra incendios",
-    fecha_finalizacion: ISODate("2026-08-20T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-06-25T00:00:00Z"),
     tecnico: {
       nombre: "Miguel Torres",
       telefono: "987030162"
@@ -2095,15 +2501,16 @@ db.reportes_servicio.insertMany([
     checklist: [
       {
         item: "Presión de red",
-        resultado: "conforme"
+        resultado: "no aplica"
       },
       {
         item: "Mangueras",
-        resultado: "conforme"
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
       },
       {
         item: "Extintores",
-        resultado: "no aplica"
+        resultado: "conforme"
       },
       {
         item: "Señalización",
@@ -2115,7 +2522,7 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      presion_red_psi: 90
+      presion_red_psi: 110
     },
     evidencias: [
       {
@@ -2127,71 +2534,62 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_22/despues.jpg",
         descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_22/informe.pdf",
-        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1027",
+        comprobante: "F001-1030",
         categoria: "mano de obra",
-        monto: 1004.89
-      },
-      {
-        comprobante: "F001-1028",
-        categoria: "repuestos",
-        monto: 447.61
+        monto: 905.98
       }
     ],
     conformidad: {
       firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-08-20T00:00:00Z")
+      fecha: ISODate("2026-06-25T00:00:00Z")
     }
   },
   {
     id_orden: 23,
-    id_equipo: 15,
-    equipo: "Sistema contra incendios",
+    id_equipo: 14,
+    equipo: "Ascensor",
     edificio: "Torre Miraflores Park",
     proveedor: {
-      id_proveedor: 3,
-      razon_social: "Protección Contra Incendios del Perú S.A.C.",
-      ruc: "20523698743"
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
     },
-    tipo_servicio: "Inspección de sistema contra incendios",
-    fecha_finalizacion: ISODate("2026-06-25T00:00:00Z"),
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-07-08T00:00:00Z"),
     tecnico: {
-      nombre: "Miguel Torres",
+      nombre: "Luis Huamán",
       telefono: "987031533"
     },
     checklist: [
       {
-        item: "Presión de red",
+        item: "Frenos",
         resultado: "no aplica"
       },
       {
-        item: "Mangueras",
+        item: "Cables de tracción",
         resultado: "conforme"
       },
       {
-        item: "Extintores",
+        item: "Puertas de cabina",
         resultado: "conforme"
       },
       {
-        item: "Señalización",
+        item: "Botonera",
         resultado: "conforme"
       },
       {
-        item: "Luces de emergencia",
-        resultado: "conforme"
+        item: "Prueba de paracaídas",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
       }
     ],
     mediciones: {
-      presion_red_psi: 100
+      nivelacion_mm: 3
     },
     evidencias: [
       {
@@ -2207,34 +2605,34 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1029",
+        comprobante: "F001-1031",
         categoria: "mano de obra",
-        monto: 832.93
+        monto: 440.21
       },
       {
-        comprobante: "F001-1030",
+        comprobante: "F001-1032",
         categoria: "repuestos",
-        monto: 537.52
+        monto: 132.29
       }
     ],
     conformidad: {
       firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-06-25T00:00:00Z")
+      fecha: ISODate("2026-07-08T00:00:00Z")
     }
   },
   {
     id_orden: 24,
-    id_equipo: 16,
+    id_equipo: 6,
     equipo: "Cisterna",
-    edificio: "Edificio Las Palmeras",
+    edificio: "Condominio Parque San Martín",
     proveedor: {
       id_proveedor: 2,
       razon_social: "HidroServicios Lima E.I.R.L.",
       ruc: "20512378962"
     },
     tipo_servicio: "Limpieza y desinfección de cisterna",
-    fecha_finalizacion: ISODate("2026-10-24T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-07-08T00:00:00Z"),
     tecnico: {
       nombre: "Pedro Quispe",
       telefono: "987032904"
@@ -2262,7 +2660,7 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      cloro_residual_ppm: 0.76
+      cloro_residual_ppm: 0.89
     },
     evidencias: [
       {
@@ -2274,51 +2672,135 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_24/despues.jpg",
         descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_24/informe.pdf",
+        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1031",
+        comprobante: "F001-1033",
         categoria: "mano de obra",
-        monto: 435.97
+        monto: 538.32
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Palmeras",
+      firmado_por: "Conserje Martín",
       cargo: "conserje",
-      fecha: ISODate("2026-10-24T00:00:00Z")
+      fecha: ISODate("2026-07-08T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 25,
+    id_equipo: 4,
+    equipo: "Ascensor",
+    edificio: "Residencial Los Olivos",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-07-16T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987034275"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_25/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_25/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1034",
+        categoria: "mano de obra",
+        monto: 493.52
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-07-16T00:00:00Z")
     }
   },
   {
     id_orden: 26,
-    id_equipo: 17,
-    equipo: "Bomba de agua",
-    edificio: "Edificio Las Palmeras",
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
     proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
     },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-08-23T00:00:00Z"),
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-07-15T00:00:00Z"),
     tecnico: {
-      nombre: "Pedro Quispe",
+      nombre: "Luis Huamán",
       telefono: "987035646"
     },
     checklist: [
       {
-        item: "Diagnóstico de falla",
+        item: "Frenos",
         resultado: "conforme"
       },
       {
-        item: "Cambio de pieza",
+        item: "Cables de tracción",
         resultado: "conforme"
       },
       {
-        item: "Prueba de funcionamiento",
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
         resultado: "conforme"
       }
     ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
     evidencias: [
       {
         tipo: "foto",
@@ -2329,106 +2811,36 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_26/despues.jpg",
         descripcion: "Trabajo terminado"
-      },
-      {
-        tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_26/informe.pdf",
-        descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1032",
+        comprobante: "F001-1035",
         categoria: "mano de obra",
-        monto: 363.86
+        monto: 398.96
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Palmeras",
+      firmado_por: "Conserje Martín",
       cargo: "conserje",
-      fecha: ISODate("2026-08-23T00:00:00Z")
+      fecha: ISODate("2026-07-15T00:00:00Z")
     }
   },
   {
     id_orden: 27,
-    id_equipo: 18,
-    equipo: "Tablero eléctrico",
-    edificio: "Edificio Las Palmeras",
+    id_equipo: 7,
+    equipo: "Bomba de agua",
+    edificio: "Condominio Parque San Martín",
     proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
-    },
-    tipo_servicio: "Mantenimiento de tablero eléctrico",
-    fecha_finalizacion: ISODate("2026-06-17T00:00:00Z"),
-    tecnico: {
-      nombre: "Raúl Chávez",
-      telefono: "987037017"
-    },
-    checklist: [
-      {
-        item: "Ajuste de borneras",
-        resultado: "observado",
-        observacion: "Desgaste visible, programar cambio"
-      },
-      {
-        item: "Termografía",
-        resultado: "observado",
-        observacion: "Desgaste visible, programar cambio"
-      },
-      {
-        item: "Interruptores diferenciales",
-        resultado: "conforme"
-      },
-      {
-        item: "Puesta a tierra",
-        resultado: "conforme"
-      }
-    ],
-    mediciones: {
-      temperatura_max_c: 38,
-      resistencia_tierra_ohm: 5.3
-    },
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_27/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_27/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1033",
-        categoria: "mano de obra",
-        monto: 595.91
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Palmeras",
-      cargo: "conserje",
-      fecha: ISODate("2026-06-17T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 28,
-    id_equipo: 19,
-    equipo: "Ascensor",
-    edificio: "Edificio Las Palmeras",
-    proveedor: {
-      id_proveedor: 5,
-      razon_social: "Juan Pérez Gamarra",
-      ruc: "10456789125"
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
     },
     tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-05-06T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-07-16T00:00:00Z"),
     tecnico: {
-      nombre: "Jorge Vílchez",
-      telefono: "987038388"
+      nombre: "Pedro Quispe",
+      telefono: "987037017"
     },
     checklist: [
       {
@@ -2444,6 +2856,83 @@ db.reportes_servicio.insertMany([
         resultado: "conforme"
       }
     ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_27/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_27/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_27/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1036",
+        categoria: "mano de obra",
+        monto: 481.84
+      },
+      {
+        comprobante: "F001-1037",
+        categoria: "repuestos",
+        monto: 124.84
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-07-16T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 28,
+    id_equipo: 19,
+    equipo: "Ascensor",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-07-20T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987038388"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
     evidencias: [
       {
         tipo: "foto",
@@ -2458,48 +2947,58 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1034",
+        comprobante: "F001-1038",
         categoria: "mano de obra",
-        monto: 677.5
+        monto: 432.25
       }
     ],
     conformidad: {
       firmado_por: "Conserje Palmeras",
       cargo: "conserje",
-      fecha: ISODate("2026-05-06T00:00:00Z")
+      fecha: ISODate("2026-07-20T00:00:00Z")
     }
   },
   {
     id_orden: 29,
-    id_equipo: 19,
-    equipo: "Ascensor",
-    edificio: "Edificio Las Palmeras",
+    id_equipo: 21,
+    equipo: "Cisterna",
+    edificio: "Condominio Villa Surco",
     proveedor: {
-      id_proveedor: 1,
-      razon_social: "Ascensores Andinos S.A.C.",
-      ruc: "20498765431"
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
     },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-05-14T00:00:00Z"),
+    tipo_servicio: "Limpieza y desinfección de cisterna",
+    fecha_finalizacion: ISODate("2026-07-21T00:00:00Z"),
     tecnico: {
-      nombre: "Luis Huamán",
+      nombre: "Pedro Quispe",
       telefono: "987039759"
     },
     checklist: [
       {
-        item: "Diagnóstico de falla",
-        resultado: "observado",
-        observacion: "Desgaste visible, programar cambio"
-      },
-      {
-        item: "Cambio de pieza",
+        item: "Vaciado",
         resultado: "conforme"
       },
       {
-        item: "Prueba de funcionamiento",
+        item: "Limpieza de paredes",
+        resultado: "conforme"
+      },
+      {
+        item: "Desinfección con cloro",
+        resultado: "conforme"
+      },
+      {
+        item: "Tapa hermética",
+        resultado: "conforme"
+      },
+      {
+        item: "Análisis de cloro residual",
         resultado: "conforme"
       }
     ],
+    mediciones: {
+      cloro_residual_ppm: 0.55
+    },
     evidencias: [
       {
         tipo: "foto",
@@ -2510,41 +3009,246 @@ db.reportes_servicio.insertMany([
         tipo: "foto",
         url: "https://evidencias.condotrack.pe/orden_29/despues.jpg",
         descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1039",
+        categoria: "mano de obra",
+        monto: 533.72
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-07-21T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 30,
+    id_equipo: 3,
+    equipo: "Tablero eléctrico",
+    edificio: "Residencial Los Olivos",
+    proveedor: {
+      id_proveedor: 4,
+      razon_social: "ElectroMant Técnicos S.R.L.",
+      ruc: "20534567894"
+    },
+    tipo_servicio: "Mantenimiento de tablero eléctrico",
+    fecha_finalizacion: ISODate("2026-07-26T00:00:00Z"),
+    tecnico: {
+      nombre: "Raúl Chávez",
+      telefono: "987041130"
+    },
+    checklist: [
+      {
+        item: "Ajuste de borneras",
+        resultado: "conforme"
+      },
+      {
+        item: "Termografía",
+        resultado: "conforme"
+      },
+      {
+        item: "Interruptores diferenciales",
+        resultado: "conforme"
+      },
+      {
+        item: "Puesta a tierra",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      temperatura_max_c: 42,
+      resistencia_tierra_ohm: 4.2
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_30/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_30/despues.jpg",
+        descripcion: "Trabajo terminado"
       },
       {
         tipo: "informe",
-        url: "https://evidencias.condotrack.pe/orden_29/informe.pdf",
+        url: "https://evidencias.condotrack.pe/orden_30/informe.pdf",
         descripcion: "Informe técnico"
       }
     ],
     pagos: [
       {
-        comprobante: "F001-1035",
+        comprobante: "F001-1040",
         categoria: "mano de obra",
-        monto: 615.4
+        monto: 607.65
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Palmeras",
+      firmado_por: "Conserje Olivos",
       cargo: "conserje",
-      fecha: ISODate("2026-05-14T00:00:00Z")
+      fecha: ISODate("2026-07-26T00:00:00Z")
     }
   },
   {
-    id_orden: 30,
-    id_equipo: 20,
+    id_orden: 31,
+    id_equipo: 24,
+    equipo: "Ascensor",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-07-25T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987042501"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "no aplica"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_31/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_31/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1041",
+        categoria: "mano de obra",
+        monto: 407.07
+      },
+      {
+        comprobante: "F001-1042",
+        categoria: "repuestos",
+        monto: 109.42
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-07-25T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 32,
+    id_equipo: 12,
+    equipo: "Bomba de agua",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-07-27T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987043872"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "conforme"
+      },
+      {
+        item: "Presostato",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      }
+    ],
+    mediciones: {
+      presion_psi: 50,
+      amperaje_a: 7.1
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_32/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_32/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1043",
+        categoria: "mano de obra",
+        monto: 384.14
+      },
+      {
+        comprobante: "F001-1044",
+        categoria: "repuestos",
+        monto: 186.35
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-07-27T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 33,
+    id_equipo: 25,
     equipo: "Sistema contra incendios",
-    edificio: "Edificio Las Palmeras",
+    edificio: "Condominio Villa Surco",
     proveedor: {
       id_proveedor: 3,
       razon_social: "Protección Contra Incendios del Perú S.A.C.",
       ruc: "20523698743"
     },
     tipo_servicio: "Inspección de sistema contra incendios",
-    fecha_finalizacion: ISODate("2026-06-22T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-07-27T00:00:00Z"),
     tecnico: {
       nombre: "Miguel Torres",
-      telefono: "987041130"
+      telefono: "987045243"
     },
     checklist: [
       {
@@ -2569,132 +3273,7 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      presion_red_psi: 100
-    },
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_30/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_30/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1036",
-        categoria: "mano de obra",
-        monto: 815.78
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Palmeras",
-      cargo: "conserje",
-      fecha: ISODate("2026-06-22T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 31,
-    id_equipo: 21,
-    equipo: "Cisterna",
-    edificio: "Condominio Villa Surco",
-    proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
-    },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-07-22T00:00:00Z"),
-    tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987042501"
-    },
-    checklist: [
-      {
-        item: "Diagnóstico de falla",
-        resultado: "conforme"
-      },
-      {
-        item: "Cambio de pieza",
-        resultado: "conforme"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "conforme"
-      }
-    ],
-    evidencias: [
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_31/antes.jpg",
-        descripcion: "Estado inicial"
-      },
-      {
-        tipo: "foto",
-        url: "https://evidencias.condotrack.pe/orden_31/despues.jpg",
-        descripcion: "Trabajo terminado"
-      }
-    ],
-    pagos: [
-      {
-        comprobante: "F001-1037",
-        categoria: "mano de obra",
-        monto: 536.6
-      },
-      {
-        comprobante: "F001-1038",
-        categoria: "repuestos",
-        monto: 239.9
-      }
-    ],
-    conformidad: {
-      firmado_por: "Conserje Surco",
-      cargo: "conserje",
-      fecha: ISODate("2026-07-22T00:00:00Z")
-    }
-  },
-  {
-    id_orden: 33,
-    id_equipo: 22,
-    equipo: "Bomba de agua",
-    edificio: "Condominio Villa Surco",
-    proveedor: {
-      id_proveedor: 2,
-      razon_social: "HidroServicios Lima E.I.R.L.",
-      ruc: "20512378962"
-    },
-    tipo_servicio: "Revisión de bombas de agua",
-    fecha_finalizacion: ISODate("2026-06-06T00:00:00Z"),
-    tecnico: {
-      nombre: "Pedro Quispe",
-      telefono: "987045243"
-    },
-    checklist: [
-      {
-        item: "Sellos mecánicos",
-        resultado: "observado",
-        observacion: "Se recomienda reemplazo en 3 meses"
-      },
-      {
-        item: "Rodamientos",
-        resultado: "conforme"
-      },
-      {
-        item: "Presostato",
-        resultado: "conforme"
-      },
-      {
-        item: "Ruido y vibración",
-        resultado: "observado",
-        observacion: "Desgaste visible, programar cambio"
-      }
-    ],
-    mediciones: {
-      presion_psi: 45,
-      amperaje_a: 6.5
+      presion_red_psi: 110
     },
     evidencias: [
       {
@@ -2715,48 +3294,64 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1039",
+        comprobante: "F001-1045",
         categoria: "mano de obra",
-        monto: 329.62
+        monto: 859.23
+      },
+      {
+        comprobante: "F001-1046",
+        categoria: "repuestos",
+        monto: 232.44
       }
     ],
     conformidad: {
       firmado_por: "Conserje Surco",
       cargo: "conserje",
-      fecha: ISODate("2026-06-06T00:00:00Z")
+      fecha: ISODate("2026-07-27T00:00:00Z")
     }
   },
   {
     id_orden: 34,
-    id_equipo: 23,
-    equipo: "Tablero eléctrico",
-    edificio: "Condominio Villa Surco",
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
     proveedor: {
-      id_proveedor: 4,
-      razon_social: "ElectroMant Técnicos S.R.L.",
-      ruc: "20534567894"
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
     },
-    tipo_servicio: "Reparación correctiva",
-    fecha_finalizacion: ISODate("2026-08-25T00:00:00Z"),
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-08-06T00:00:00Z"),
     tecnico: {
-      nombre: "Raúl Chávez",
+      nombre: "Luis Huamán",
       telefono: "987046614"
     },
     checklist: [
       {
-        item: "Diagnóstico de falla",
+        item: "Frenos",
         resultado: "conforme"
       },
       {
-        item: "Cambio de pieza",
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
         resultado: "observado",
         observacion: "Se recomienda reemplazo en 3 meses"
-      },
-      {
-        item: "Prueba de funcionamiento",
-        resultado: "conforme"
       }
     ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
     evidencias: [
       {
         tipo: "foto",
@@ -2771,56 +3366,47 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1040",
+        comprobante: "F001-1047",
         categoria: "mano de obra",
-        monto: 527.14
+        monto: 445.36
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Surco",
+      firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-08-25T00:00:00Z")
+      fecha: ISODate("2026-08-06T00:00:00Z")
     }
   },
   {
     id_orden: 35,
-    id_equipo: 23,
+    id_equipo: 13,
     equipo: "Tablero eléctrico",
-    edificio: "Condominio Villa Surco",
+    edificio: "Torre Miraflores Park",
     proveedor: {
-      id_proveedor: 5,
-      razon_social: "Juan Pérez Gamarra",
-      ruc: "10456789125"
+      id_proveedor: 4,
+      razon_social: "ElectroMant Técnicos S.R.L.",
+      ruc: "20534567894"
     },
-    tipo_servicio: "Mantenimiento de tablero eléctrico",
-    fecha_finalizacion: ISODate("2026-09-14T00:00:00Z"),
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-08-10T00:00:00Z"),
     tecnico: {
-      nombre: "Jorge Vílchez",
+      nombre: "Raúl Chávez",
       telefono: "987047985"
     },
     checklist: [
       {
-        item: "Ajuste de borneras",
+        item: "Diagnóstico de falla",
         resultado: "conforme"
       },
       {
-        item: "Termografía",
-        resultado: "observado",
-        observacion: "Se recomienda reemplazo en 3 meses"
-      },
-      {
-        item: "Interruptores diferenciales",
+        item: "Cambio de pieza",
         resultado: "conforme"
       },
       {
-        item: "Puesta a tierra",
+        item: "Prueba de funcionamiento",
         resultado: "conforme"
       }
     ],
-    mediciones: {
-      temperatura_max_c: 42,
-      resistencia_tierra_ohm: 3.0
-    },
     evidencias: [
       {
         tipo: "foto",
@@ -2835,34 +3421,34 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1041",
+        comprobante: "F001-1048",
         categoria: "mano de obra",
-        monto: 499.62
+        monto: 766.6
       },
       {
-        comprobante: "F001-1042",
+        comprobante: "F001-1049",
         categoria: "repuestos",
-        monto: 220.26
+        monto: 192.65
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Surco",
+      firmado_por: "Conserje Park",
       cargo: "conserje",
-      fecha: ISODate("2026-09-14T00:00:00Z")
+      fecha: ISODate("2026-08-10T00:00:00Z")
     }
   },
   {
     id_orden: 36,
-    id_equipo: 24,
+    id_equipo: 4,
     equipo: "Ascensor",
-    edificio: "Condominio Villa Surco",
+    edificio: "Residencial Los Olivos",
     proveedor: {
       id_proveedor: 1,
       razon_social: "Ascensores Andinos S.A.C.",
       ruc: "20498765431"
     },
     tipo_servicio: "Mantenimiento preventivo de ascensor",
-    fecha_finalizacion: ISODate("2026-05-27T00:00:00Z"),
+    fecha_finalizacion: ISODate("2026-08-14T00:00:00Z"),
     tecnico: {
       nombre: "Luis Huamán",
       telefono: "987049356"
@@ -2882,7 +3468,7 @@ db.reportes_servicio.insertMany([
       },
       {
         item: "Botonera",
-        resultado: "no aplica"
+        resultado: "conforme"
       },
       {
         item: "Prueba de paracaídas",
@@ -2890,7 +3476,7 @@ db.reportes_servicio.insertMany([
       }
     ],
     mediciones: {
-      nivelacion_mm: 2
+      nivelacion_mm: 5
     },
     evidencias: [
       {
@@ -2911,63 +3497,121 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1043",
+        comprobante: "F001-1050",
         categoria: "mano de obra",
-        monto: 733.92
-      },
-      {
-        comprobante: "F001-1044",
-        categoria: "repuestos",
-        monto: 271.53
+        monto: 486.26
       }
     ],
     conformidad: {
-      firmado_por: "Conserje Surco",
+      firmado_por: "Conserje Olivos",
       cargo: "conserje",
-      fecha: ISODate("2026-05-27T00:00:00Z")
+      fecha: ISODate("2026-08-14T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 37,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-08-14T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987050727"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_37/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_37/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1051",
+        categoria: "mano de obra",
+        monto: 460.53
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-08-14T00:00:00Z")
     }
   },
   {
     id_orden: 38,
-    id_equipo: 25,
-    equipo: "Sistema contra incendios",
-    edificio: "Condominio Villa Surco",
+    id_equipo: 7,
+    equipo: "Bomba de agua",
+    edificio: "Condominio Parque San Martín",
     proveedor: {
-      id_proveedor: 3,
-      razon_social: "Protección Contra Incendios del Perú S.A.C.",
-      ruc: "20523698743"
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
     },
-    tipo_servicio: "Inspección de sistema contra incendios",
-    fecha_finalizacion: ISODate("2026-07-27T00:00:00Z"),
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-08-16T00:00:00Z"),
     tecnico: {
-      nombre: "Miguel Torres",
+      nombre: "Pedro Quispe",
       telefono: "987052098"
     },
     checklist: [
       {
-        item: "Presión de red",
-        resultado: "observado",
-        observacion: "Requiere ajuste en próxima visita"
-      },
-      {
-        item: "Mangueras",
+        item: "Sellos mecánicos",
         resultado: "conforme"
       },
       {
-        item: "Extintores",
+        item: "Rodamientos",
         resultado: "conforme"
       },
       {
-        item: "Señalización",
+        item: "Presostato",
         resultado: "conforme"
       },
       {
-        item: "Luces de emergencia",
+        item: "Ruido y vibración",
         resultado: "conforme"
       }
     ],
     mediciones: {
-      presion_red_psi: 90
+      presion_psi: 50,
+      amperaje_a: 7.3
     },
     evidencias: [
       {
@@ -2983,20 +3627,1369 @@ db.reportes_servicio.insertMany([
     ],
     pagos: [
       {
-        comprobante: "F001-1045",
+        comprobante: "F001-1052",
         categoria: "mano de obra",
-        monto: 1035.23
+        monto: 362.95
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-08-16T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 39,
+    id_equipo: 22,
+    equipo: "Bomba de agua",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-08-20T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987053469"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
       },
       {
-        comprobante: "F001-1046",
-        categoria: "repuestos",
-        monto: 446.37
+        item: "Rodamientos",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Presostato",
+        resultado: "conforme"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      presion_psi: 55,
+      amperaje_a: 6.9
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_39/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_39/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_39/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1053",
+        categoria: "mano de obra",
+        monto: 414.95
       }
     ],
     conformidad: {
       firmado_por: "Conserje Surco",
       cargo: "conserje",
-      fecha: ISODate("2026-07-27T00:00:00Z")
+      fecha: ISODate("2026-08-20T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 40,
+    id_equipo: 17,
+    equipo: "Bomba de agua",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-08-22T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987054840"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_40/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_40/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1054",
+        categoria: "mano de obra",
+        monto: 523.21
+      },
+      {
+        comprobante: "F001-1055",
+        categoria: "repuestos",
+        monto: 176.02
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-08-22T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 41,
+    id_equipo: 23,
+    equipo: "Tablero eléctrico",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 4,
+      razon_social: "ElectroMant Técnicos S.R.L.",
+      ruc: "20534567894"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-08-25T00:00:00Z"),
+    tecnico: {
+      nombre: "Raúl Chávez",
+      telefono: "987056211"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_41/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_41/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1056",
+        categoria: "mano de obra",
+        monto: 784.04
+      },
+      {
+        comprobante: "F001-1057",
+        categoria: "repuestos",
+        monto: 302.31
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-08-25T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 42,
+    id_equipo: 24,
+    equipo: "Ascensor",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-08-24T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987057582"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "no aplica"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_42/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_42/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_42/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1058",
+        categoria: "mano de obra",
+        monto: 428.46
+      },
+      {
+        comprobante: "F001-1059",
+        categoria: "repuestos",
+        monto: 249.42
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-08-24T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 43,
+    id_equipo: 2,
+    equipo: "Bomba de agua",
+    edificio: "Residencial Los Olivos",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-09-05T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987058953"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Presostato",
+        resultado: "conforme"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      presion_psi: 55,
+      amperaje_a: 6.6
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_43/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_43/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1060",
+        categoria: "mano de obra",
+        monto: 361.27
+      },
+      {
+        comprobante: "F001-1061",
+        categoria: "repuestos",
+        monto: 154.1
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-05T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 44,
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-09-08T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987060324"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "observado",
+        observacion: "Se recomienda reemplazo en 3 meses"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_44/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_44/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1062",
+        categoria: "mano de obra",
+        monto: 390.9
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-08T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 45,
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-09-06T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987061695"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_45/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_45/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_45/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1063",
+        categoria: "mano de obra",
+        monto: 623.86
+      },
+      {
+        comprobante: "F001-1064",
+        categoria: "repuestos",
+        monto: 340.79
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-06T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 46,
+    id_equipo: 17,
+    equipo: "Bomba de agua",
+    edificio: "Edificio Las Palmeras",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-09-07T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987063066"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "conforme"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "conforme"
+      },
+      {
+        item: "Presostato",
+        resultado: "conforme"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      presion_psi: 45,
+      amperaje_a: 7.5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_46/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_46/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1065",
+        categoria: "mano de obra",
+        monto: 379.44
+      },
+      {
+        comprobante: "F001-1066",
+        categoria: "repuestos",
+        monto: 99.11
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Palmeras",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-07T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 47,
+    id_equipo: 23,
+    equipo: "Tablero eléctrico",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 5,
+      razon_social: "Juan Pérez Gamarra",
+      ruc: "10456789125"
+    },
+    tipo_servicio: "Mantenimiento de tablero eléctrico",
+    fecha_finalizacion: ISODate("2026-09-14T00:00:00Z"),
+    tecnico: {
+      nombre: "Jorge Vílchez",
+      telefono: "987064437"
+    },
+    checklist: [
+      {
+        item: "Ajuste de borneras",
+        resultado: "conforme"
+      },
+      {
+        item: "Termografía",
+        resultado: "conforme"
+      },
+      {
+        item: "Interruptores diferenciales",
+        resultado: "conforme"
+      },
+      {
+        item: "Puesta a tierra",
+        resultado: "no aplica"
+      }
+    ],
+    mediciones: {
+      temperatura_max_c: 38,
+      resistencia_tierra_ohm: 3.8
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_47/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_47/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1067",
+        categoria: "mano de obra",
+        monto: 557.08
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-14T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 48,
+    id_equipo: 4,
+    equipo: "Ascensor",
+    edificio: "Residencial Los Olivos",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-09-15T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987065808"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 3
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_48/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_48/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_48/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1068",
+        categoria: "mano de obra",
+        monto: 498.39
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Olivos",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-15T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 49,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-09-14T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987067179"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_49/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_49/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1069",
+        categoria: "mano de obra",
+        monto: 437.74
+      },
+      {
+        comprobante: "F001-1070",
+        categoria: "repuestos",
+        monto: 166.0
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-14T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 50,
+    id_equipo: 6,
+    equipo: "Cisterna",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 5,
+      razon_social: "Juan Pérez Gamarra",
+      ruc: "10456789125"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-09-17T00:00:00Z"),
+    tecnico: {
+      nombre: "Jorge Vílchez",
+      telefono: "987068550"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_50/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_50/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1071",
+        categoria: "mano de obra",
+        monto: 801.93
+      },
+      {
+        comprobante: "F001-1072",
+        categoria: "repuestos",
+        monto: 263.53
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-17T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 51,
+    id_equipo: 21,
+    equipo: "Cisterna",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Reparación correctiva",
+    fecha_finalizacion: ISODate("2026-09-22T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987069921"
+    },
+    checklist: [
+      {
+        item: "Diagnóstico de falla",
+        resultado: "conforme"
+      },
+      {
+        item: "Cambio de pieza",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de funcionamiento",
+        resultado: "conforme"
+      }
+    ],
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_51/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_51/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_51/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1073",
+        categoria: "mano de obra",
+        monto: 667.67
+      },
+      {
+        comprobante: "F001-1074",
+        categoria: "repuestos",
+        monto: 173.14
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-22T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 52,
+    id_equipo: 24,
+    equipo: "Ascensor",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-09-26T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987071292"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_52/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_52/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1075",
+        categoria: "mano de obra",
+        monto: 472.46
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-09-26T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 53,
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-10-08T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987072663"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_53/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_53/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1076",
+        categoria: "mano de obra",
+        monto: 438.31
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-10-08T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 54,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-10-14T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987074034"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "no aplica"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_54/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_54/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_54/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1077",
+        categoria: "mano de obra",
+        monto: 443.06
+      },
+      {
+        comprobante: "F001-1078",
+        categoria: "repuestos",
+        monto: 243.94
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-10-14T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 55,
+    id_equipo: 12,
+    equipo: "Bomba de agua",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 2,
+      razon_social: "HidroServicios Lima E.I.R.L.",
+      ruc: "20512378962"
+    },
+    tipo_servicio: "Revisión de bombas de agua",
+    fecha_finalizacion: ISODate("2026-10-24T00:00:00Z"),
+    tecnico: {
+      nombre: "Pedro Quispe",
+      telefono: "987075405"
+    },
+    checklist: [
+      {
+        item: "Sellos mecánicos",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Rodamientos",
+        resultado: "conforme"
+      },
+      {
+        item: "Presostato",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Ruido y vibración",
+        resultado: "no aplica"
+      }
+    ],
+    mediciones: {
+      presion_psi: 55,
+      amperaje_a: 8.0
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_55/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_55/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1079",
+        categoria: "mano de obra",
+        monto: 352.98
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-10-24T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 56,
+    id_equipo: 24,
+    equipo: "Ascensor",
+    edificio: "Condominio Villa Surco",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-10-26T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987076776"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "observado",
+        observacion: "Requiere ajuste en próxima visita"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_56/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_56/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1080",
+        categoria: "mano de obra",
+        monto: 493.18
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Surco",
+      cargo: "conserje",
+      fecha: ISODate("2026-10-26T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 58,
+    id_equipo: 14,
+    equipo: "Ascensor",
+    edificio: "Torre Miraflores Park",
+    proveedor: {
+      id_proveedor: 1,
+      razon_social: "Ascensores Andinos S.A.C.",
+      ruc: "20498765431"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-11-07T00:00:00Z"),
+    tecnico: {
+      nombre: "Luis Huamán",
+      telefono: "987079518"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Botonera",
+        resultado: "observado",
+        observacion: "Desgaste visible, programar cambio"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 2
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_58/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_58/despues.jpg",
+        descripcion: "Trabajo terminado"
+      },
+      {
+        tipo: "informe",
+        url: "https://evidencias.condotrack.pe/orden_58/informe.pdf",
+        descripcion: "Informe técnico"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1081",
+        categoria: "mano de obra",
+        monto: 415.56
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Park",
+      cargo: "conserje",
+      fecha: ISODate("2026-11-07T00:00:00Z")
+    }
+  },
+  {
+    id_orden: 60,
+    id_equipo: 9,
+    equipo: "Ascensor",
+    edificio: "Condominio Parque San Martín",
+    proveedor: {
+      id_proveedor: 5,
+      razon_social: "Juan Pérez Gamarra",
+      ruc: "10456789125"
+    },
+    tipo_servicio: "Mantenimiento preventivo de ascensor",
+    fecha_finalizacion: ISODate("2026-11-16T00:00:00Z"),
+    tecnico: {
+      nombre: "Jorge Vílchez",
+      telefono: "987082260"
+    },
+    checklist: [
+      {
+        item: "Frenos",
+        resultado: "conforme"
+      },
+      {
+        item: "Cables de tracción",
+        resultado: "conforme"
+      },
+      {
+        item: "Puertas de cabina",
+        resultado: "conforme"
+      },
+      {
+        item: "Botonera",
+        resultado: "conforme"
+      },
+      {
+        item: "Prueba de paracaídas",
+        resultado: "conforme"
+      }
+    ],
+    mediciones: {
+      nivelacion_mm: 5
+    },
+    evidencias: [
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_60/antes.jpg",
+        descripcion: "Estado inicial"
+      },
+      {
+        tipo: "foto",
+        url: "https://evidencias.condotrack.pe/orden_60/despues.jpg",
+        descripcion: "Trabajo terminado"
+      }
+    ],
+    pagos: [
+      {
+        comprobante: "F001-1082",
+        categoria: "mano de obra",
+        monto: 389.47
+      }
+    ],
+    conformidad: {
+      firmado_por: "Conserje Martín",
+      cargo: "conserje",
+      fecha: ISODate("2026-11-16T00:00:00Z")
     }
   }
 ]);
@@ -3004,8 +4997,8 @@ db.reportes_servicio.insertMany([
 db.incidencias.insertMany([
   {
     codigo: "INC-2026-001",
-    id_edificio: 4,
-    edificio: "Edificio Las Palmeras",
+    id_edificio: 1,
+    edificio: "Residencial Los Olivos",
     unidad: "202",
     reportado_por: {
       nombre: "Andrea Salas",
@@ -3015,38 +5008,39 @@ db.incidencias.insertMany([
     descripcion: "El ascensor se detiene entre pisos y hace un ruido fuerte al frenar.",
     prioridad: "urgente",
     estado: "en atención",
-    fecha_reporte: ISODate("2026-11-20T00:00:00Z"),
-    id_equipo: 19,
+    fecha_reporte: ISODate("2026-11-19T00:00:00Z"),
+    id_equipo: 4,
     seguimiento: [
       {
-        fecha: ISODate("2026-11-20T00:00:00Z"),
+        fecha: ISODate("2026-11-19T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por residente",
         usuario: "Andrea Salas"
       },
       {
-        fecha: ISODate("2026-11-21T00:00:00Z"),
+        fecha: ISODate("2026-11-20T00:00:00Z"),
         estado: "en atención",
         comentario: "Se coordinó la visita con el proveedor",
         usuario: "administración"
       }
     ],
     etiquetas: ["ruido", "detencion"],
+    id_orden: 61,
     adjuntos: ["https://evidencias.condotrack.pe/incidencias/INC-2026-001.jpg"]
   },
   {
     codigo: "INC-2026-002",
     id_edificio: 2,
     edificio: "Condominio Parque San Martín",
-    unidad: "101",
+    unidad: "202",
     reportado_por: {
-      nombre: "Carlos Mendoza Ríos",
+      nombre: "Rosa Castillo Flores",
       rol: "propietario"
     },
     categoria: "ascensor",
-    descripcion: "El ascensor está detenido desde ayer y hay adultos mayores en el piso 6.",
-    prioridad: "urgente",
-    estado: "en atención",
+    descripcion: "El ascensor se detuvo dos veces esta semana y hay adultos mayores en el piso 6.",
+    prioridad: "alta",
+    estado: "abierta",
     fecha_reporte: ISODate("2026-11-27T00:00:00Z"),
     id_equipo: 9,
     seguimiento: [
@@ -3054,17 +5048,10 @@ db.incidencias.insertMany([
         fecha: ISODate("2026-11-27T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por propietario",
-        usuario: "Carlos Mendoza Ríos"
-      },
-      {
-        fecha: ISODate("2026-11-28T00:00:00Z"),
-        estado: "en atención",
-        comentario: "Se coordinó la visita con el proveedor",
-        usuario: "administración"
+        usuario: "Rosa Castillo Flores"
       }
     ],
-    etiquetas: ["detencion"],
-    id_orden: 39
+    etiquetas: ["detencion"]
   },
   {
     codigo: "INC-2026-003",
@@ -3104,30 +5091,30 @@ db.incidencias.insertMany([
     descripcion: "El agua sale con olor a cloro y algo turbia después de la limpieza de la cisterna.",
     prioridad: "media",
     estado: "resuelta",
-    fecha_reporte: ISODate("2026-07-09T00:00:00Z"),
+    fecha_reporte: ISODate("2026-05-20T00:00:00Z"),
     id_equipo: 11,
     seguimiento: [
       {
-        fecha: ISODate("2026-07-09T00:00:00Z"),
+        fecha: ISODate("2026-05-20T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por propietario",
         usuario: "Lucía Paredes Vega"
       },
       {
-        fecha: ISODate("2026-07-10T00:00:00Z"),
+        fecha: ISODate("2026-05-21T00:00:00Z"),
         estado: "en atención",
         comentario: "Se coordinó la visita con el proveedor",
         usuario: "administración"
       },
       {
-        fecha: ISODate("2026-07-12T00:00:00Z"),
+        fecha: ISODate("2026-05-23T00:00:00Z"),
         estado: "resuelta",
         comentario: "Trabajo realizado y verificado",
         usuario: "administración"
       }
     ],
     etiquetas: ["calidad_agua"],
-    id_orden: 17,
+    id_orden: 7,
     adjuntos: ["https://evidencias.condotrack.pe/incidencias/INC-2026-004.jpg"]
   },
   {
@@ -3159,7 +5146,7 @@ db.incidencias.insertMany([
     codigo: "INC-2026-006",
     id_edificio: 2,
     edificio: "Condominio Parque San Martín",
-    unidad: "E-23",
+    unidad: "E-24",
     reportado_por: {
       nombre: "Martín Céspedes",
       rol: "conserje"
@@ -3190,39 +5177,39 @@ db.incidencias.insertMany([
       rol: "propietario"
     },
     categoria: "otros",
-    descripcion: "No se informó en el grupo cuánto costó la última reparación del ascensor.",
+    descripcion: "No se informó en el grupo cuánto costó el último mantenimiento del ascensor.",
     prioridad: "baja",
     estado: "cerrada",
-    fecha_reporte: ISODate("2026-07-15T00:00:00Z"),
+    fecha_reporte: ISODate("2026-07-17T00:00:00Z"),
     id_equipo: 4,
     seguimiento: [
       {
-        fecha: ISODate("2026-07-15T00:00:00Z"),
+        fecha: ISODate("2026-07-17T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por propietario",
         usuario: "Carlos Mendoza Ríos"
       },
       {
-        fecha: ISODate("2026-07-16T00:00:00Z"),
+        fecha: ISODate("2026-07-18T00:00:00Z"),
         estado: "en atención",
         comentario: "Se coordinó la visita con el proveedor",
         usuario: "administración"
       },
       {
-        fecha: ISODate("2026-07-18T00:00:00Z"),
+        fecha: ISODate("2026-07-20T00:00:00Z"),
         estado: "resuelta",
         comentario: "Trabajo realizado y verificado",
         usuario: "administración"
       },
       {
-        fecha: ISODate("2026-07-19T00:00:00Z"),
+        fecha: ISODate("2026-07-21T00:00:00Z"),
         estado: "cerrada",
         comentario: "El residente confirmó la solución",
         usuario: "Carlos Mendoza Ríos"
       }
     ],
     etiquetas: ["transparencia"],
-    id_orden: 6,
+    id_orden: 25,
     adjuntos: ["https://evidencias.condotrack.pe/incidencias/INC-2026-007.jpg"]
   },
   {
@@ -3261,15 +5248,15 @@ db.incidencias.insertMany([
       }
     ],
     etiquetas: ["fuga"],
-    id_orden: 26
+    id_orden: 40
   },
   {
     codigo: "INC-2026-009",
     id_edificio: 5,
     edificio: "Condominio Villa Surco",
-    unidad: "202",
+    unidad: "303",
     reportado_por: {
-      nombre: "Elena Gutiérrez Soto",
+      nombre: "Jorge Salinas Quispe",
       rol: "propietario"
     },
     categoria: "limpieza",
@@ -3283,7 +5270,7 @@ db.incidencias.insertMany([
         fecha: ISODate("2026-07-24T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por propietario",
-        usuario: "Elena Gutiérrez Soto"
+        usuario: "Jorge Salinas Quispe"
       },
       {
         fecha: ISODate("2026-07-25T00:00:00Z"),
@@ -3301,7 +5288,7 @@ db.incidencias.insertMany([
         fecha: ISODate("2026-07-28T00:00:00Z"),
         estado: "cerrada",
         comentario: "El residente confirmó la solución",
-        usuario: "Elena Gutiérrez Soto"
+        usuario: "Jorge Salinas Quispe"
       }
     ],
     etiquetas: []
@@ -3338,7 +5325,7 @@ db.incidencias.insertMany([
     edificio: "Condominio Parque San Martín",
     unidad: "303",
     reportado_por: {
-      nombre: "Rosa Castillo Flores",
+      nombre: "Andrés Rojas Pinto",
       rol: "propietario"
     },
     categoria: "seguridad",
@@ -3352,7 +5339,7 @@ db.incidencias.insertMany([
         fecha: ISODate("2026-11-12T00:00:00Z"),
         estado: "abierta",
         comentario: "Incidencia registrada por propietario",
-        usuario: "Rosa Castillo Flores"
+        usuario: "Andrés Rojas Pinto"
       },
       {
         fecha: ISODate("2026-11-13T00:00:00Z"),
@@ -3362,13 +5349,13 @@ db.incidencias.insertMany([
       }
     ],
     etiquetas: ["extintor"],
-    id_orden: 15
+    id_orden: 59
   },
   {
     codigo: "INC-2026-012",
     id_edificio: 4,
     edificio: "Edificio Las Palmeras",
-    unidad: "101",
+    unidad: "303",
     reportado_por: {
       nombre: "Andrés Rojas Pinto",
       rol: "propietario"

@@ -21,10 +21,12 @@ printjson(db.equipos.aggregate([
 
 // ===================== SALAZAR MEJÍA, CLINT PATRICK =====================
 print("#### M3. Incidencias abiertas o en atención de prioridad alta o urgente");
-printjson(db.incidencias.find(
-  { estado: { $in: ["abierta", "en atención"] }, prioridad: { $in: ["alta", "urgente"] } },
-  { _id: 0, codigo: 1, edificio: 1, categoria: 1, prioridad: 1, estado: 1, fecha_reporte: 1 }
-).sort({ prioridad: -1, fecha_reporte: 1 }).toArray());
+printjson(db.incidencias.aggregate([
+  { $match: { estado: { $in: ["abierta", "en atención"] }, prioridad: { $in: ["alta", "urgente"] } } },
+  { $addFields: { nivel_prioridad: { $indexOfArray: [["baja", "media", "alta", "urgente"], "$prioridad"] } } },
+  { $sort: { nivel_prioridad: -1, fecha_reporte: 1 } },
+  { $project: { _id: 0, codigo: 1, edificio: 1, categoria: 1, prioridad: 1, estado: 1, fecha_reporte: 1 } }
+]).toArray());
 
 print("#### M4. Resumen de incidencias por categoría");
 printjson(db.incidencias.aggregate([
